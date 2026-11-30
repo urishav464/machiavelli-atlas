@@ -1,6 +1,6 @@
 # תיק עובדות: "שני שומרים" (אטלס הדיונים, פרק 5, סיפור א)
 
-**סטטוס:** טיוטה, לפני בדיקה עצמאית (30.11.2026).
+**סטטוס:** עבר בדיקה עצמאית כפולה (30.11.2026). בודק א (טענות 1–106): 97 נכונות, 8 תוקנו, 1 לא אומתה (26, Del Lucchese, לא נכנסת למפה). בודק ב (טענות 107–217): 94 נכונות, 14 תוקנו, 2 שגויות (160, 175: תוקנו), 1 לא אומתה (203, נומידיה ב-100: רק בכרטיס, בלי מעמד). התיקונים בסוף התיק, לפני הדוחות.
 
 **היקף:** דיונים א 5, מתחילת הפרק ועד "come nel seguente capitolo si dirà". לפי האפיון הסיפור בעמ' 17 במהדורת שלם. המסקנה ("fare uno imperio") באה אחרי "סולם המשרות", שהאפיון שם בעמ' 18, ולכן היא כנראה בעמ' 18 (היסק). מקיאוולי משווה שלוש רפובליקות: בספרטה ובוונציה "השמירה על החירות" הושמה בידי האצילים, וברומא בידי הפלבס. התיק בודק שלושה דברים: (1) באיזה מוסד המקורות שמים את השמירה בכל רפובליקה; (2) כמה זמן חיה החירות של כל אחת, ולפי איזה מניין; (3) מה כל אחת עשתה בשטח: "לשמור על עצמה" או "לעשות אימפריה". המפה משווה היקף, ולא מציירת מחדש מה שכבר באטלס: ערים לפי מעמד, תוויות רכות ואזורים מקווקווים.
 
@@ -536,3 +536,485 @@
 **מאגרים:** Pleiades (`isawnyu/pleiades.datasets`, `places.csv`, במטמון המקומי). GeoNames (`lutangar/cities.json`, במטמון המקומי).
 
 **תיקים קודמים באטלס שהטענות שלהם נכתבו כאן מחדש:** `facts/ch00-explorers.md` (108), `facts/ch01-athens-venice.md` (170–175, 237), `facts/ch02-sparta.md` (16, 24, 28, 29, 32, 92, 98, 100, 115, 129.1, 134, 144, 145, 155–156, 158, 160, 167–168, 186, 266, 331, 334, 352), `facts/ch02-rome.md` (170–172, 175, ה2).
+
+---
+
+## תיקונים לפי הבדיקה (הגרסה שנכנסת למפה)
+
+הטענות שלמעלה נשארות כפי שנכתבו. כאן התיקונים, בלשון הבודקים. במקום שיש סתירה, הסעיף הזה קובע.
+
+**מבודק א:**
+- **54:** אצל מקיאוולי עצמו יש בספרטה "plebe" נפרדת מהאצילים: "i gradi della città si distendevano in pochi cittadini ed erano tenuti discosto dalla plebe" (ד א 6). לכן "האצילים של מקיאוולי הם כל האזרחים" אינו היסק נכון. במפה: פער בין התמונה שלו (אצילים מול פלבס) לבין המקורות העתיקים (כל האזרחים, מעל ההילוטים).
+- **62:** "בערך 110 ק"מ לכל כיוון" שגוי, וטגאה בעלת ברית ולא שטח נשלט. לפי פליאדס: פילוס 69.4 ק"מ, מתוני 70.6, כף טנארון 77.6, כף מלאה 98.6, קיתרה 109.0. במפה: "עד כ-110 ק"מ מהעיר (קיתרה)".
+- **73:** השנה 421 מופיעה כבר ב-Annales Veneti, "dopo il 1220" (Calvelli ו-Marrone 2023). התאריך 25 במרץ בא מצו מזויף שהפיץ ג'קופו דונדי "entro il 1334". לא משמש במפה.
+- **75:** מקיאוולי לא מתאר סדר סגור "מההתחלה". הוא מתאר סגירה אחרי שהאוכלוסייה גדלה. מה שלא עומד מול המחקר הוא "qualunque allora abitava in Vinegia fu fatto del governo": לפי Puga ו-Trefler (עמ' 21), נבחרו מחדש אוטומטית רק מי שישבו במועצה בארבע השנים הקודמות.
+- **80:** קרמה נכנעה לוונציה ב-1449, אחרי מצור, ולא ב-1429. ברגמו עברה לוונציה בשלום פרארה (1428).
+- **87:** בחלק של האפיפיור בקמבריי גם "Faenza and its castles ... Cesena and Imola". סבויה והונגריה מקבלות את חלקן רק "if it joined". "מונטניאנה" לא במקור ("Scodosia di Montagna").
+- **104:** קרמונה: ונציה גם שלחה "1,500 cavalry and 4,000 infantry".
+- **106:** "בכסף ובתחבולה" מתאים במלואו רק לקפריסין. בדלמטיה, אחרי הקנייה, זיגיסמונד ניסה לקחת אותה בחזרה, ונציה ניצחה במוטה (1412) ולקחה את ערי החוף עד 1420. נמלי אפוליה נמסרו גם "in riconoscimento dell'aiuto ricevuto".
+- **85:** ההסכם של באניולו: שני מקורות נותנים אוגוסט 1484. במפה רק "1484".
+- **25:** מה שנדפס ב-1529 הוא התרגום הלטיני של לסקריס, לא היוונית.
+
+**מבודק ב:**
+- **160 (שגויה):** רוברטו וטריאסטה לא היו שכנות של ונציה ב-1508: רוברטו הייתה שלה מ-1416 עד 1509, וטריאסטה נכבשה ב-1508 (שביתת הנשק, "6 June 1508"). במפה שתיהן ערי ונציה.
+- **175 (שגויה):** לאפסוס יש רשומה ראשית בפליאדס: 599612, "Ephesus/Arsinoe(ia)", precise. לא משמשת במפה.
+- **109:** ליוויוס ודיוניסיוס לא חלוקים על המספר: גם אצל ליוויוס נבחרו בסוף חמישה. המחלוקת היא על הדרך ועל חלק מהשמות.
+- **130 ו-200:** ברשימה חסרות גאליה הקיסאלפינית (203) ואיליריקום (167). הפער בין המקורות גדול: סיציליה 241 מול 211 אצל ולייוס, מקדוניה 167 מול 146. ספרד הוחזקה רק בחלקה: "varie possessa et saepe amissa partibus" (ולייוס 2.38.4). במפה: אין צביעה של ספרד, רק תווית וערים, והכרטיס אומר זאת.
+- **134:** "in carcere necatus est": הומת בכלא.
+- **135:** באראוסיו ניצחו רק הקימברים; הטאוטונים הצטרפו אחר כך.
+- **148:** "ἐλευθέριοι": בעלי רוח של בני חורין, לא "חופשיים".
+- **150:** ההשוואה 4.8 מתארת איך ליקורגוס כפה את הסדר; את ההיסק על האצולה מבססים על ליקורגוס 29.6.
+- **197:** הונגריה רק הוזמנה לליגה. לא משמשת במפה.
+- **202:** בוקכוס כ"בעל ברית" הוא היסק: "foedus et amicitia dabuntur, quom meruerit" (סלוסטיוס, יוגורתא 104.5).
+- **210:** "בערך מחצית או פחות", ולא "פחות ממחצית".
+- **212:** על השליטה ביוון מקיאוולי כן מספר (ד א 6). ב"מה מקיאוולי לא מספר" נשארת רק מסניה.
+- **217:** "סותר" חזק מדי; "מסבך".
+- **136:** ליוויוס מספר את ביטול המשמעת בשנת הקונסולים של 189 (38.35.1). במפה: "בערך ב-188".
+
+**הכרעות מעודכנות:**
+- **ה4 (עודכנה):** בכרטיס של ספרטה גם הפער: אצל מקיאוולי פלבס נפרדת, ובמקורות העתיקים כל האזרחים מעל ההילוטים.
+- **ה13 (עודכנה):** משך החיים של ספרטה: "800 שנה (ליוויוס)", בלי שנת סיום מדויקת ("בערך 188").
+- **ה16 (עודכנה):** רוברטו וטריאסטה נוספו כערי ונציה (`vassal`), בכרטיס: 1416, ו-1508.
+- **ה22 (נשארת):** נומידיה ב-100 בלי מעמד במפה (טענה 203 לא אומתה).
+- בצעד 5 נשארו רק שלוש נקודות (ספרטה, ונציה, רומא), בלי שכבת עולם.
+
+---
+
+## בדיקה עצמאית, חלק א: "שני שומרים" (פרק 5), טענות 1–106
+
+### בדיקה עצמאית: "שני שומרים" (פרק 5, סיפור א), טענות 1–106
+
+**הבודק:** בודק עצמאי. ראיתי רק את קובץ הטענות (`.check/ch05-guards-claims.md`), בלי טיוטות ובלי נימוקים. הטווח שלי: טענות 1–106 (מקיאוולי, הערת המקורות, ספרטה, ונציה). טענות 107 ואילך אצל בודק אחר.
+**תאריך:** 30.11.2026.
+
+---
+
+#### 1. סיכום
+
+| הכרעה | מספר טענות |
+|---|---|
+| נכון | 97 |
+| נכון חלקית | 8 (54, 62, 73, 75, 80, 87, 104, 106) |
+| שגוי | 0 |
+| לא אומת | 1 (26) |
+
+בנוסף, בשלוש טענות יש חלק שלא ניתן לבדוק כאן: העמודים במהדורת שלם (4, 10) והנוסח העברי של שלם (6). העובדות עצמן בטענות האלה נכונות.
+
+##### הטענות שצריך לתקן (התיקון המדויק)
+
+- **54** (ה"אצילים" של ספרטה = כל גוף האזרחים): ההיסק סותר את מקיאוולי עצמו. בד א 6 הוא מבחין **בתוך** ספרטה בין "Nobilità" ל-"Plebe": "i gradi della città si distendevano in pochi cittadini ed erano tenuti discosto dalla plebe", והמלכים "posti in mezzo di quella Nobilità" שמרו על "la Plebe difesa da ogni ingiuria". **תיקון:** "היסטורית, הספרטיאטים כולם היו מיעוט קטן מעל הפריאויקים וההילוטים (טענות 51–53). אבל מקיאוולי מצייר בתוך ספרטה גם 'פלבס' שהמשרות 'tenuti discosto' ממנו. זה פער בין התמונה שלו לבין מה שהמקורות מספרים, ולא זיהוי של 'האצילים' שלו עם כל האזרחים."
+- **62** (מרחקים מספרטה): שלושת המרחקים והכיוונים נכונים. אבל "בערך 110 ק"מ לכל כיוון" לא נכון, וטגאה (41.5 ק"מ) הייתה בעלת ברית ולא שטח בשליטה ישירה. חישבתי מפליאדס: לפילוס/קוריפסיון (570640) 69.4 ק"מ, כיוון 258°; למתוני (570483) 70.6 ק"מ, 245°; לכף טיינרון (570703) 77.6 ק"מ, 176°; לכף מלאה (570455) 98.6 ק"מ, 135°; לקיתרה 109.0 ק"מ, 150°. **תיקון:** "השטח שבשליטה ישירה (לקוניה ומסניה) מגיע עד כ-70 ק"מ מערבה (החוף של מסניה), כ-78 ק"מ דרומה (טיינרון) וכ-100–110 ק"מ דרום-מזרחה (מלאה, קיתרה). צפונה הוא קצר: טגאה, 41.5 ק"מ, כבר בעלת ברית."
+- **73** (421 "אגדה מהמאה ה-14"): הציטוטים מ-Lee נכונים. ההערה על 421 לא מדויקת. לפי Calvelli ו-Marrone (Ateneo Veneto, 2023), המקור העתיק ביותר הידוע לשנה 421 הוא Annales Veneti, "dopo il 1220": "Anno domini currente CCCCtum XXI edificatio civitatis Venetiarum". את "צו הייסוד" המזויף ("chiaramente spurio"), עם "die 25 Martii", הפיץ יעקופו דונדי "entro il 1334". History Walks in Venice מייחס את הסיפור ל-Chronicon Altinate, שנכתב לדבריו במאה ה-12. The Art Newspaper (2021) כותב שהעדות המוקדמת ביותר היא היומן של סאנודו מ-1514. **תיקון:** "אגדה מימי הביניים: השנה 421 מתועדת מהמאה ה-13 (Annales Veneti), והיום 25 במרץ מופיע ב'צו' מזויף שדונדי הפיץ עד 1334. המקורות המודרניים חלוקים על העדות הראשונה."
+- **75** (מסקנה על ונציה): מקיאוולי **לא** מציג את הסדר כמצב מההתחלה. בד א 6 הוא מתאר סגירה שקרתה אחרי שהאוכלוסייה גדלה: "come furano cresciuti in tanto numero ... chiusero la via a tutti quelli altri che vi venissono ad abitare di nuovo". המילים "quando e' nacque" מתייחסות לרגע הסגירה. מה שבאמת לא מתאים למחקר הוא הטענה שבאותו רגע "qualunque allora abitava in Vinegia fu fatto del governo". לפי Puga ו-Trefler (עמ' 21), ב-1297 רק מי שישבו במועצה "in the previous four years" נבחרו מחדש אוטומטית, והשאר נתקלו ב-"significant obstacles". **תיקון:** "מקיאוולי מתאר סגירה אחת, שבה כל מי שגר אז בוונציה נכלל בממשל. בפועל הסגירה נמשכה מ-1297 עד 1323 (Puga ו-Trefler) או כמאה שנה (בריטניקה), ובהצבעה של 1297 לא כל התושבים נכללו." (לא בדקתי את המילה "הבוגרים": גיל הכניסה למועצה לא מופיע באף מקור שפתחתי.)
+- **80** (ברשה, ברגמו, קרמה): הציטוט "A Venetian governor was established at Bergamo and Crema (1429)" נאמן לוויקיפדיה, אבל לגבי קרמה הוא שגוי. הוא גם סותר את טענה 81. לפי ויקיפדיה, "Venetian walls of Crema": "In February 1449 a Venetian troop ... laid siege to Crema", והעיר "capitulated the following September". **תיקון:** "ברשה: 1426 (בריטניקה). ברגמו: הסכם פרארה, 1428 (מושל ונציאני מ-1429). קרמה: נכנעה לוונציה בספטמבר 1449, אחרי מצור, ושלום לודי (1454) אישר אותה." צריך למחוק את "קרמה (1429)".
+- **87** (חלוקת קמבריי): ארבעה דיוקים. (א) לאפיפיור: "Ravenna, Cervia, Rimini, Faenza and its castles, and also some possessions near Cesena and Imola". חסר "וטירותיה" וחסרים השטחים ליד צ'זנה ואימולה. (ב) סבויה והונגריה מקבלות את חלקן רק "if it joined the alliance". (ג) "(אזור מונטניאנה)" הוא תוספת שלא מופיעה במקור. הנוסח שם: "Scodosia di Montagna". (ד) בריטניקה לא "מאשרת את החלוקה". היא מתארת מה כל צד קיבל בפועל: Maximilian "took Verona, Vicenza, and Padua"; Julius II "recovered the cities in the Romagna"; Ferdinand "received back territory in Apulia ... including the port of Brindisi".
+- **104** (קרמונה "בתשלום"): לפי אותו מקור (טענה 83), ונציה גם התחייבה "supply 1,500 cavalry and 4,000 infantry" להתקפה על מילאנו. **תיקון:** "קרמונה, 1499: בהסכם, בתשלום של חלק מהוצאות המלך, ובהשתתפות צבאית במלחמה על מילאנו."
+- **106** (המסקנה על "בכסף ובתחבולה"): צריך לסייג אותה. דלמטיה: את הזכויות ונציה קנתה ב-1409. אבל לפי אותו דף בוויקיפדיה, "Sigismund tried to recover the territory but Venice defeated his troops in the Battle of Motta (1412)", וונציה "took control of the coastal cities by 1420" (טראו ושפליט מופיעים בטבלה רק מ-1420). נמלי אפוליה: לא רק הלוואה, אלא גם "in riconoscimento dell'aiuto ricevuto" (עזרה צבאית נגד שארל השמיני). קרמונה: ראו 104. **תיקון:** "'בכסף ובתחבולה' מתאים במלואו לקפריסין. לגבי דלמטיה, נמלי אפוליה וקרמונה הוא מתאים רק בחלקו, כי שם כסף והסכם באו יחד עם מלחמה או עזרה צבאית. לליבת היבשה (פדובה, ורונה, ברשה, ברגמו) הוא לא מתאים. לכן 'את רובו' מוגזם."
+
+##### הערות שאין בהן צורך בתיקון, אבל כדאי לדעת אותן
+
+- **22:** התוספת "[בים]" היא פרשנות של התיק. מקיאוולי לא כותב "ים" במשפט, רק מנגיד ל-"in terra". הפרשנות סבירה. שימו לב: "הנסיך" 12 מדבר על ונציאנים שנלחמו "con la plebe armata", וד א 6 אומר שהם לא השתמשו בפלבס במלחמה ("non adoperare la plebe in guerra, come i Viniziani"). זו סתירה אצל מקיאוולי עצמו, וכדאי להזכיר אותה בכרטיס.
+- **25:** את הנתונים 1529 ו-1549 אישרתי אצל Hexter (Studies in the Renaissance): הערה 8, "The first edition of Polybius containing the surviving fragment of Book vi" (1549), והערה 41, התרגום הלטיני של לסקריס לקטע הצבא (ונציה, 1529). מה שנדפס ב-1529 היה תרגום לטיני, לא המקור היווני. Hexter כותב גם שמקיאוולי לקח את רוב ד א 2 מפוליביוס 6 בלי לציין אותו. לכן "אם הכיר" זהיר יותר ממה שהמחקר אומר.
+- **53:** אצל אריסטו כתוב "οὐδὲ χίλιοι τὸ πλῆθος ἦσαν", בעבר ("לא היו אפילו אלף"), מיד אחרי "μίαν γὰρ πληγὴν οὐχ ὑπήνεγκεν ἡ πόλις". המילה "בימיו" היא פירוש מקובל, אבל היא לא כתובה במקור.
+- **72:** המשפט בוויקיפדיה ממשיך: "but only about 230 of them had a right to vote".
+- **74:** את דנדולו (697), את יוחנן הדיאקון (713–715, היסק של History Walks in Venice מ"Anastasius ... Liutprand") ואת אורסו כ"first historically known" (ויקיפדיה, 726) אימתתי. את ההפניה ל**גספרי ול-Calaon** לא אימתתי.
+- **77:** את 17 בנובמבר 1405 ויקיפדיה מביאה בפתיח בלי הפניה, ובגוף הערך עם הפניה ל-Ganguzza Billanovich (1977), ולא ל-Mallett. Mallett (עמ' 186, 188) מאשר את ויצ'נצה, את ורונה ואת הכניעה של פדובה ב-22 בנובמבר.
+- **81:** Brown אכן כותב "acquired Crema and Treviglio as well" (שלום לודי). אבל קרמה נכנעה כבר ב-1449 (ראו 80). לכן לודי אישר את קרמה, ולא הוסיף אותה.
+- **83:** בוויקיפדיה, Romane עמ' 123 הוא ההפניה לקרמונה, להוצאות ולחיילים. עמ' 120 מופנה לעניין אחר (המניעים של ונציה).
+- **85:** "7 August 1484" מופיע בוויקיפדיה (Domini di Terraferma), ו-boglewood.com כותב "Peace finally returned in August 1484 with a treaty signed at Bagnolo". מול "7 April" אצל Law יש שני מקורות שאומרים אוגוסט. **המלצה:** במפה לכתוב "אוגוסט 1484", ולציין את Law כסטייה (כנראה טעות דפוס).
+- **99:** "the 'two eyes of the Republic'" מופיע בוויקיפדיה בלי הפניה.
+
+---
+
+#### 2. שיטה ומגבלות
+
+**מה נפתח בפועל:**
+
+- **מקיאוולי, באיטלקית:** `~/.atlas-cache/src/machiavelli/1-2.txt` (ד א 4–6, כל הטקסט), `1-9.txt` (ד א 37), `1-12.txt` (ד א 55), `3-9.txt` (ד ג 31). "הנסיך": `~/.atlas-cache/ext/classics-reader/corpora/machiavelli/data/03.conllu`, `12.conllu` (שורות `# text`). כל ציטוט הושווה מילה במילה, וגבולות הפרקים נבדקו.
+- **יוונית, Perseus מקומי** (חילצתי עם `tools/sources/extract.py`): פלוטרכוס, "ליקורגוס" (`tlg0007.tlg004.perseus-grc2`, ותרגום eng2); פוליביוס ספר 6 (`tlg0543.tlg001.perseus-grc2`); דיוניסיוס 2.14 (`tlg0081.tlg001.perseus-grc2`); אריסטו, "פוליטיקה" (`tlg0086.tlg035.perseus-grc2`), לפי עמוד ושורה של בקר, בסקריפט שלי שקורא את ה-milestones. גם החלוקה לפרקים 2.9 ו-4.9 אומתה לפי ה-ross_section; קסנופון, "חוקת הלקדמונים" (`tlg0032.tlg010`, יוונית ותרגום); הרודוטוס 6, 7, 9 (`tlg0016.tlg001.perseus-grc2`); תוקידידס 1, 2, 4 (`tlg0003.tlg001.perseus-grc2`).
+- **לטינית:** ליוויוס 3 ו-38 (`phi0914.phi001.perseus-lat2`), לטענה 24. חיפשתי בכל ליוויוס "ephor" ו-"Lycurg": אין אצלו אפורים, ואין דיון בשאלה "בידי מי השמירה" בספרטה. קיקרו, "על המדינה" 2.58 (`phi0474.phi043.perseus-lat2` המקומי). מ-The Latin Library ב-GitHub: `cicero/leg3.txt` (על החוקים 3.16–17), `cicero/repub2.txt`, `vell2.txt` (ולייוס 2.38–39). בגלל הבדל בין המהדורות: הנוסח בטענה 45, "sunt item quinque, quos illi ephoros appellant", תואם ל-Perseus. ב-Latin Library כתוב "quinque illi quos".
+- **מרחקים:** haversine (R=6371.0088), עם הקואורדינטות של פליאדס (`pleiades-places.csv`) לספרטה, ועם GeoNames (`cities.json`) לוונציה. כל המספרים בטענות 62, 90 ו-100 שוחזרו בדיוק, עד הספרה העשרונית והמעלה.
+- **מקורות מקוונים (WebFetch על תוצאות WebSearch):**
+  - Puga ו-Trefler, [CEMFI WP 1307](https://www.cemfi.es/ftp/wp/1307.pdf), עמ' 21 ו-23.
+  - [History Walks in Venice, chronology](https://historywalksvenice.com/list/chronology-of-major-venetian-state-institutions/); [John the Deacon](https://historywalksvenice.com/translation/the-first-doges-john-the-deacon/); [Dandolo](https://historywalksvenice.com/translation/the-first-doges-chronica-per-extensum-descripta/); [The Birthday of Venice](https://historywalksvenice.com/?p=1811).
+  - בריטניקה: [Great Council](https://www.britannica.com/topic/Great-Council-Venetian-political-organization); [Italy: Venice in the 14th century](https://www.britannica.com/place/Italy/Venice-in-the-14th-century); [Francesco Foscari](https://www.britannica.com/biography/Francesco-Foscari); [League of Cambrai](https://www.britannica.com/print/article/90599); [Caterina Cornaro](https://www.britannica.com/print/article/137873).
+  - Horatio Brown, CMH פרק 8: נפתח דרך [constitution.org/1-Activism/elec/cmh108.html](https://constitution.org/1-Activism/elec/cmh108.html), אותו טקסט עם אותו מספור עמודים בתוכן העניינים. את הכתובת ב-mateo.uni-mannheim.de שבתיק לא פתחתי.
+  - Law 1992, [Cambridge](https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/venetian-mainland-state-in-the-fifteenth-century/2D692F8E478F5CF14CD249FAE9F10EA3): נראו רק הערות 2 ו-46. המאמר עצמו בתשלום.
+  - ויקיפדיה: [War of Padua](https://en.wikipedia.org/wiki/War_of_Padua), [Domini di Terraferma](https://en.wikipedia.org/wiki/Domini_di_Terraferma), [Concio](https://en.wikipedia.org/wiki/Concio), [Venetian Senate](https://en.wikipedia.org/wiki/Venetian_Senate), [List of doges](https://en.wikipedia.org/wiki/List_of_doges_of_Venice), [Orso Ipato](https://en.wikipedia.org/wiki/Orso_Ipato), [Treaty of Blois (1499)](https://en.wikipedia.org/wiki/Treaty_of_Blois_(1499)), [League of Cambrai](https://en.wikipedia.org/wiki/League_of_Cambrai), [War of the League of Cambrai](https://en.wikipedia.org/wiki/War_of_the_League_of_Cambrai), [Stato da Màr](https://en.wikipedia.org/wiki/Stato_da_M%C3%A0r), [Siege of Negroponte (1470)](https://en.wikipedia.org/wiki/Siege_of_Negroponte_(1470)), [Ottoman–Venetian War (1499–1503)](https://en.wikipedia.org/wiki/Ottoman%E2%80%93Venetian_War_(1499%E2%80%931503)), [Dalmatia under Venetian rule](https://en.wikipedia.org/wiki/Dalmatia_under_Venetian_rule), [Wars in Lombardy](https://en.wikipedia.org/wiki/Wars_in_Lombardy), [Venetian walls of Crema](https://en.wikipedia.org/wiki/Venetian_walls_of_Crema), [Treaty of Lodi](https://en.wikipedia.org/wiki/Treaty_of_Lodi), [Republic of Ragusa](https://en.wikipedia.org/wiki/Republic_of_Ragusa), [Discourses on Livy](https://en.wikipedia.org/wiki/Discourses_on_Livy).
+  - Perri, [PDF ב-brindisiweb](https://www.brindisiweb.it/storia/doc/2017-Brindisi%20al%20tempo%20dei%20re%20aragonesi%20sul%20trono%20di%20Napoli-G.Perri.pdf).
+  - Lee, [Engelsberg Ideas](https://engelsbergideas.com/?p=3965). Lendering, [livius.org](https://www.livius.org/person/velleius-paterculus/paterculus-roman-history/).
+  - Hexter, ["Seyssel, Machiavelli, and Polybius VI"](https://cambridge.org/core/journals/studies-in-the-renaissance/article/seyssel-machiavelli-and-polybius-vi-the-mystery-of-the-missing-translation/878635D39D69272092C1B573A1F71810), ההערות שנראות בעמוד.
+  - [Vatican palimpsests, Vat. lat. 5757](https://spotlight.vatlib.it/palimpsests/about/vat-lat-5757-inf) ו-[historyofinformation](https://www.historyofinformation.com/detail.php?entryid=3059) (מאי, 1819).
+  - [SEP, Machiavelli (2022)](https://plato.stanford.edu/archives/fall2022/entries/machiavelli/) ו-[IEP](https://iep.utm.edu/machiave/) (תיארוך "הדיונים").
+  - [boglewood, Rovigo](https://www.boglewood.com/timeline/rovigo.html) (באניולו).
+  - [Calvelli–Marrone, Ateneo Veneto](https://ateneoveneto.org/wp-content/uploads/2023/06/Calvelli-Marrone.pdf) ו-[The Art Newspaper](https://www.theartnewspaper.com/2021/04/05/six-scholars-fool-the-public-with-invented-documents-about-the-date-venice-was-founded) (421).
+  - רשומת [PhilArchive](https://dc2.philarchive.org/rec/DELMAS) של Del Lucchese (רק פרטים ביבליוגרפיים).
+
+**מה נחסם או לא נפתח:**
+
+- **Del Lucchese 2022** ([cris.unibo.it PDF](https://cris.unibo.it/retrieve/1986bff8-0ad1-4690-ae49-f8b670f9980f/Machiavelli_%20and_Spartan%20_Equality.pdf)): WebFetch נחסם, כי בקשת ההרשאה לא נענתה. ברשומת PhilArchive אישרתי רק את הפרטים: Theoria 69 (170), 2022, עמ' 1–34. בלי המשפט ובלי מספר העמוד. לכן טענה 26 לא אומתה.
+- [en.wikipedia.org/wiki/Ferrara_War](https://en.wikipedia.org/wiki/Ferrara_War) ו-[en.wikipedia.org/wiki/De_republica](https://en.wikipedia.org/wiki/De_republica): נחסמו, כי בקשת ההרשאה לא נענתה. במקומם השתמשתי ב-boglewood ובמקורות הוותיקן ו-historyofinformation.
+- את מהדורת שלם העברית אין בידי. העמודים בטענות 4, 6 ו-10 והנוסח העברי בטענה 6 לא ניתנים לבדיקה כאן.
+- הספרים שוויקיפדיה מפנה אליהם (Mallett 1996, Norwich 1982, Lane 1973, Fisher 1948, Romane 2020, Diehl 2004, Gullino ו-Arbel 1996, Mallett ו-Shaw 2014) לא נפתחו. בדקתי רק שוויקיפדיה אכן מפנה אליהם ובאיזה עמוד, כפי שהתיק אומר.
+- את גספרי ואת Calaon (טענה 74) לא מצאתי במקור פתוח.
+
+---
+
+#### 3. טבלה
+
+| # | הכרעה | מה לא בסדר | המקור שנבדק בפועל |
+|---|---|---|---|
+| 1 | נכון | | `machiavelli/1-2.txt`, שורה 7 (כותרת ד א 5) |
+| 2 | נכון | | שם, ד א 5, פסקה 1 |
+| 3 | נכון | | שם |
+| 4 | נכון | הציטוט מדויק. "עמ' 17": לא ניתן לבדיקה כאן | שם |
+| 5 | נכון | | שם, פסקה 2 |
+| 6 | נכון | האיטלקית מדויקת. הנוסח של שלם, עמ' 17: לא ניתן לבדיקה כאן. התוכן תואם ל-"essendo i popolari preposti a guardia d'una libertà, è ragionevole ne abbiano più cura" | שם |
+| 7 | נכון | | שם |
+| 8 | נכון | | שם ("E ne dànno per esemplo la medesima Roma ...") |
+| 9 | נכון | | שם |
+| 10 | נכון | הציטוט מדויק. "עמ' 18": לא ניתן לבדיקה כאן | שם, פסקה 3 |
+| 11 | נכון | בדקתי את כל הפרק: מוסדות רומיים: Tribuni, Consolo, Censura, Pretore, Dittatore, Maestro de' cavagli. מקומות: Lacedemonii/Sparta, Viniziani/Vinegia, Roma, Capova. אין שנה | שם, כל ד א 5 |
+| 12 | נכון | | `1-2.txt`, סוף ד א 4 |
+| 13 | נכון | | `1-2.txt`, ד א 6, פסקה 1 |
+| 14 | נכון | | ד א 6, פסקה 3 |
+| 15 | נכון | | שם |
+| 16 | נכון | | ד א 6, פסקה 2 |
+| 17 | נכון | | ד א 6, סוף |
+| 18 | נכון | ארבעת הציטוטים במקומם. (ד) אומת בתוך ד א 37 | `1-2.txt`; `1-9.txt`, שורה 7 (פרק 37) |
+| 19 | נכון | | `1-12.txt`, שורה 17 (פרק 55) |
+| 20 | נכון | "monarchia" מתורגם כ"מלכות": סביר. הזיהוי עם "fare uno imperio" הוא היסק, כי המילה במקור היא "monarchia" | `3-9.txt`, שורה 10 (ד ג 31) |
+| 21 | נכון | | `03.conllu` ("per acquistare due terre in Lombardia, fecero Signore il Re di duoi terzi d'Italia") |
+| 22 | נכון | "[בים]" הוא פרשנות ולא מילה במקור. ראו גם הערה על הסתירה עם ד א 6 | `12.conllu` |
+| 23 | נכון | IEP: "begun writing the Discourses as early as 1513". SEP: "perhaps in 1514 or 1515 and completed in 1518 or 1519" | IEP; SEP |
+| 24 | נכון | הביטויים של ליוויוס אומתו (3.37.5 "munimentum libertati"; 3.45.8 "duas arces libertatis tuendae"; 3.55.4 "unicum praesidium libertatis"; 38.34.9 "per octingentos annos"). אין אצלו אפורים | Perseus `phi0914.phi001.perseus-lat2`, ספרים 3, 38, וחיפוש בכל הטקסט |
+| 25 | נכון | 1529 היה תרגום לטיני של לסקריס לקטע הצבא (Hexter, הערה 41), ו-1549 "The first edition of Polybius containing the surviving fragment of Book vi" (הערה 8). Hexter כותב שמקיאוולי לקח את רוב ד א 2 מפוליביוס 6, ולכן "אם הכיר" זהיר מדי | Hexter, Studies in the Renaissance (עמוד Cambridge) |
+| 26 | לא אומת | ה-PDF נחסם (בקשת הרשאה לא נענתה). אושרו רק הפרטים: Theoria 69 (170), 2022, עמ' 1–34. הציטוט ועמ' 11 לא אומתו | PhilArchive; cris.unibo.it (נחסם) |
+| 27 | נכון | 2.9 ו-4.9 אומתו לפי החלוקה ב-Perseus (ross_section 9 ב-1269a וב-1294a). "המפורט ביותר" הוא שיפוט | `tlg0086.tlg035.perseus-grc2` |
+| 28 | נכון | "Cicero's De re publica was discovered by Angelo Mai in 1819" (פורסם ב-1822 לפי historyofinformation: "1819-1822") | spotlight.vatlib.it; historyofinformation |
+| 29 | נכון | "In 1515 ... discovered in the abbey of Murbach ... Beatus Rhenanus"; "Five years later, he published the text". ולייוס 2.38.1: "quae cuiusque ductu gens ac natio redacta in formulam provinciae" | livius.org (Lendering); `vell2.txt` |
+| 30 | נכון | היסק | |
+| 31 | נכון | "dai Re spartani" ב-ד א 6. הרודוטוס 6.52: שני התאומים, וצאצאיהם "διαφόρους" | `1-2.txt`; `tlg0016`, 6.52 |
+| 32 | נכון | 6.1 "τριάκοντα γερουσίαν σὺν ἀρχαγέταις"; 5.8 "ἐμοὶ δὲ δοκεῖ ... ὅπως οἱ πάντες εἶεν τριάκοντα" (זו הדעה של פלוטרכוס עצמו, אחרי שתי דעות אחרות); 26.1 "τῶν ὑπὲρ ἑξήκοντα ἔτη γεγονότων", "διὰ βίου" | `tlg0007.tlg004.perseus-grc2` |
+| 33 | נכון | | שם, 5.6–5.7 |
+| 34 | נכון | | `tlg0543.tlg001.perseus-grc2`, 6.10.8–10 |
+| 35 | נכון | | `tlg0081.tlg001.perseus-grc2`, 2.14.2 |
+| 36 | נכון | | פוליטיקה 1270b24–25 |
+| 37 | נכון | | 1271a24–26 |
+| 38 | נכון | היסק, ונתמך בטענות 32–35 | |
+| 39 | נכון | | 1270b6–10 |
+| 40 | נכון | | 1270b13–17 |
+| 41 | נכון | | 1270b17–21 |
+| 42 | נכון | | 1270b25–26 |
+| 43 | נכון | | `tlg0032.tlg010.perseus-grc2`, 8.4 |
+| 44 | נכון | | שם, 15.7 |
+| 45 | נכון | 3.17 נאמר בפי קווינטוס, בן השיח, כמו שכתוב בטענה. 2.58: הנוסח של Perseus "sunt item quinque, quos illi ephoros appellant" (ב-Latin Library: "quinque illi quos") | `leg3.txt` ‏[16]–[17]; `phi0474.phi043.perseus-lat2`; `repub2.txt` |
+| 46 | נכון | "ἔτεσί που μάλιστα τριάκοντα καὶ ἑκατὸν ... τῶν περὶ Ἔλατον ... ἐπὶ Θεοπόμπου" | ליקורגוס 7.1 |
+| 47 | נכון | | ליקורגוס 29.6 |
+| 48 | נכון | "ὑπέρχονται μάλιστα τὰς ἀρχὰς"; "εἰκὸς δὲ ..." | חל"ק 8.2–8.3 |
+| 49 | נכון | סיכום נאמן של 39–48 | |
+| 50 | נכון | | פוליטיקה 1294b19–34 |
+| 51 | נכון | | הרודוטוס 7.234.2 |
+| 52 | נכון | 9.28.2: מדובר ב"τὸ μὲν δεξιὸν κέρας", האגף הימני | הרודוטוס 9.10.1, 9.28.2 |
+| 53 | נכון | "οὐδὲ χίλιοι τὸ πλῆθος ἦσαν" (1270a30–31). "בימיו" הוא פירוש, ולא כתוב במקור | פוליטיקה 1270a |
+| 54 | נכון חלקית | ההיסק סותר את ד א 6: "i gradi della città si distendevano in pochi cittadini ed erano tenuti discosto dalla plebe". מקיאוולי רואה בתוך ספרטה גם "Plebe" וגם "Nobilità". תיקון בסיכום | `1-2.txt`, ד א 6, פסקה 2 |
+| 55 | נכון | | תוקידידס 1.10.2 |
+| 56 | נכון | | 1.101.2 |
+| 57 | נכון | | 4.53.2; 1.101.2 |
+| 58 | נכון | | 1.19.1 |
+| 59 | נכון | "Πελληνῆς δὲ Ἀχαιῶν μόνοι ξυνεπολέμουν τὸ πρῶτον, ἔπειτα δὲ ὕστερον καὶ ἅπαντες" | 2.9.2 |
+| 60 | נכון | | פוליביוס 6.48.2, 6.48.5 |
+| 61 | נכון | | 6.49.1 |
+| 62 | נכון חלקית | 45.9/283°, 109.0/150°, 41.5/0° שוחזרו. "110 ק"מ לכל כיוון" שגוי, וטגאה בעלת ברית. מספרים מתוקנים בסיכום | פליאדס, חישוב haversine שלי |
+| 63 | נכון | הערת היקף | |
+| 64 | נכון | | ראו 13 |
+| 65 | נכון | HWV: "The Consiglio Maggiore was established with the power to elect the Doge". Brown: "Thus a body of four hundred and eighty members was created" (תוכן העניינים: עמ' 271) | HWV; constitution.org (CMH פרק 8) |
+| 66 | נכון | עמ' 21: "(12 votes out of 40)" | CEMFI WP 1307 |
+| 67 | נכון | עמ' 23 וההערה 42 | CEMFI; בריטניקה |
+| 68 | נכון | | CEMFI עמ' 21; בריטניקה (שני הערכים) |
+| 69 | נכון | במקור: "Avogadori de Comùn" | HWV |
+| 70 | נכון | | HWV; ויקיפדיה, Concio (בלי עמוד אצל Diehl) |
+| 71 | נכון | בריטניקה: "after the attempted coup by Marin Falier in 1355, the Council of Ten became permanently established". HWV: 1455 | HWV; בריטניקה |
+| 72 | נכון | המשך המשפט: "only about 230 of them had a right to vote". העמוד (254) לפי עוגן ההפניה | ויקיפדיה, Venetian Senate |
+| 73 | נכון חלקית | Lee נכון. "אגדה מהמאה ה-14" לא מדויק: השנה 421 מופיעה כבר ב-Annales Veneti, "dopo il 1220". תיקון בסיכום | Engelsberg; Calvelli–Marrone; HWV; The Art Newspaper |
+| 74 | נכון | דנדולו: "praised in the year of our Lord, 697". יוחנן: 713–715 (היסק של HWV). אורסו: "first historically known" (726). גספרי ו-Calaon: לא אומתו | HWV (שני עמודים); ויקיפדיה, Orso Ipato ו-List of doges |
+| 75 | נכון חלקית | קריאה לא נכונה של ד א 6 ("chiusero la via ... quando e' nacque"). תיקון בסיכום. "הבוגרים" לא נבדק | `1-2.txt`; CEMFI עמ' 21 |
+| 76 | נכון | Law, הערה 46: "before the acquisition of Treviso in 1339" | ויקיפדיה, Domini di Terraferma; Law (Cambridge) |
+| 77 | נכון | 17 בנובמבר מופיע בפתיח (בלי הפניה) ובגוף הערך עם Ganguzza Billanovich, ולא עם Mallett | ויקיפדיה, War of Padua |
+| 78 | נכון | Brown: "(November 17, 1404)". לעומת זאת ויקיפדיה (Mallett, עמ' 188): הכניעה ב-22 בנובמבר 1405, ו-1405 גם אחרי ורונה (יוני 1405) | constitution.org; War of Padua |
+| 79 | נכון | | constitution.org; Domini di Terraferma |
+| 80 | נכון חלקית | "Crema (1429)" שגוי: קרמה "capitulated the following September" (1449). תיקון בסיכום | בריטניקה, Foscari; ויקיפדיה, Wars in Lombardy ו-Venetian walls of Crema |
+| 81 | נכון | הציטוט מדויק. קרמה כבר בידי ונציה מ-1449 | constitution.org |
+| 82 | נכון | | בריטניקה, Foscari |
+| 83 | נכון | "signed on 9 February 1499". עמ' 123 הוא ההפניה לפרטים האלה | ויקיפדיה, Treaty of Blois (1499) |
+| 84 | נכון | בבריטניקה: "recovered the cities in the Romagna that Venice had seized after the death of Pope Alexander VI". השנה 1503 לא מופיעה בקטע | בריטניקה, League of Cambrai |
+| 85 | נכון | Law, הערה 2, אומתה מילה במילה. גם boglewood אומר אוגוסט 1484. המלצה: אוגוסט | Law (Cambridge); Domini di Terraferma; boglewood |
+| 86 | נכון | | Domini di Terraferma |
+| 87 | נכון חלקית | חסרים "and its castles ... Cesena and Imola". סבויה והונגריה "if it joined". "מונטניאנה" היא תוספת. בריטניקה מתארת תוצאות ולא חלוקה | ויקיפדיה ובריטניקה, League of Cambrai |
+| 88 | נכון | היסק סביר | |
+| 89 | נכון | כל ההפניות לעמודים תואמות (Mallett ו-Shaw 90–91; Norwich 404, 432–434) | בריטניקה; ויקיפדיה, War of the League of Cambrai |
+| 90 | נכון | כל ששת המרחקים, שני הכיוונים וברגמו–אודינה שוחזרו | GeoNames, חישוב שלי |
+| 91 | נכון | הטבלה בלי הפניות. Gullino ו-Arbel ברשימת המקורות | ויקיפדיה, Stato da Màr |
+| 92 | נכון | | שם |
+| 93 | נכון | 1358: "accepted the hegemony of King Louis I of Hungary". 1458: "made it a tributary of the sultan" | Stato da Màr; Republic of Ragusa |
+| 94 | נכון | | Stato da Màr; constitution.org |
+| 95 | נכון | | Stato da Màr |
+| 96 | נכון | בטבלה: הרקליון/קנדיה "ca. 1210–1669" | Stato da Màr |
+| 97 | נכון | | Stato da Màr |
+| 98 | נכון | "the castle fell on Thursday, July 12" | Siege of Negroponte (1470); Stato da Màr |
+| 99 | נכון | "two eyes" בלי הפניה | ויקיפדיה, Ottoman–Venetian War (1499–1503) |
+| 100 | נכון | כל המרחקים שוחזרו (פמגוסטה 115°) | GeoNames, חישוב שלי |
+| 101 | נכון | הערה 14 → zum.de, בלי מחבר | ויקיפדיה, Dalmatia under Venetian rule |
+| 102 | נכון | "Il 30 di marzo 1496, nella cattedrale di Brindisi si formalizzò la consegna". אין שנת פרסום בטקסט | Perri PDF |
+| 103 | נכון | | בריטניקה, Caterina Cornaro |
+| 104 | נכון חלקית | חסרה ההשתתפות הצבאית (1,500 פרשים ו-4,000 רגלים) | Treaty of Blois (1499) |
+| 105 | נכון | "and Brescia, which went to Venice" (השלום של 30 בדצמבר 1426) | Wars in Lombardy; War of Padua |
+| 106 | נכון חלקית | דלמטיה: "Battle of Motta (1412)", "took control of the coastal cities by 1420". אפוליה: גם "riconoscimento dell'aiuto". קרמונה: גם חיילים. תיקון בסיכום | Dalmatia under Venetian rule; Perri; Treaty of Blois |
+
+---
+
+## בדיקה עצמאית, חלק ב: "שני שומרים" (פרק 5), טענות 107–217
+
+### בדיקה עצמאית: "שני שומרים" (פרק 5, סיפור א), טענות 107 עד 217
+
+**בודק ב'.** בדקתי רק את טענות 107–217 בעותק `.check/ch05-guards-claims.md`. טענות 1–106 שייכות לבודק אחר. לא ראיתי טיוטה, נימוקים או את `index.html`. **תאריך:** 30.11.2026.
+
+---
+
+#### 1. סיכום
+
+**111 טענות בטווח:** 94 נכונות, 14 נכונות חלקית, 2 שגויות, 1 לא אומתה.
+
+בנוסף, יש שני פרטים שאי אפשר לבדוק כאן: הערת העורך בשלם (עמ' 18, בטענה 138), והתאריך 188 בטענה 136, כי הדף שניסיתי לפתוח נחסם.
+
+##### טענות שדורשות שינוי
+
+**שגוי**
+
+- **160 (השכנים של ונציה ב-1508):** רוברטו וטריאסטה לא היו שכנות. ב-1508 שתיהן היו בידי ונציה.
+  - **רוברטו:** "For about a century (from 1416 until 1509) Rovereto belonged to the Serenissima" ([Wikipedia, List of Podestà of Rovereto](https://en.wikipedia.org/wiki/List_of_Podest%C3%A0_of_Rovereto)). בריטניקה: "ruled ... by Venice (1416–1509) and Austria (1509–1918)" ([Britannica, Rovereto](https://www.britannica.com/place/Rovereto)).
+  - **טריאסטה:** אלביאנו כבש ב-1508 את "Gorizia, Trieste, Pisino, Fiume and Postojna", ו-"on 6 June 1508" מקסימיליאן חתם על שביתת נשק ([Wikipedia, Battle of Cadore](https://en.wikipedia.org/wiki/Battle_of_Cadore)). זה מתאים לטענה 92 בתיק עצמו ("בשנים 1508–1509 גם טריאסטה ופיומה").
+  - **התיקון:** להוציא את רוברטו ואת טריאסטה מרשימת השכנים, ולהעביר אותן לערי ונציה. רוברטו היא `vassal`. טריאסטה, גוריציה, פורדנונה ופיומה הן `gain`, כי נכבשו ב-1508.
+  - הקואורדינטות עצמן נכונות.
+- **175 (אפסוס):** המשפט "אין בפליאדס המקומי רשומה ראשית בשם" שגוי. ב-CSV המקומי יש את הרשומה 599612, "Ephesus/Arsinoe(ia)", בנקודה 37.94016, 27.34240, ברמת דיוק precise: "was the most important ancient metropolis of Ionian Asia Min[or]".
+  - **התיקון:** להשתמש ב-599612. התיאטרון (818256726) רחוק ממנה רק 0.10 ק"מ, ולכן המפה לא משתנה.
+  - כנראה חיפשו "Ephesos", והכלי `pleiades.py` לא מוצא בחיפוש הזה את "Ephesus".
+
+**נכון חלקית**
+
+- **109:** ליוויוס וד"ה לא חלוקים על המספר הסופי. גם אצל ליוויוס נבחרו בסוף חמישה: "ita tribuni plebei creati duo ... hi tres collegas sibi creaverunt; in his Sicinium fuisse constat" (2.33.2).
+  - המחלוקת היא על הדרך: אצל ליוויוס נבחרו שניים, והם צירפו עוד שלושה. אצל ד"ה ("νεμηθεὶς δʼ ὁ δῆμος ... κουρίας", 6.89.1) חמישה נבחרו יחד.
+  - יש מחלוקת גם על חלק מהשמות. סיקיניוס וליקיניוס מופיעים אצל שניהם.
+  - על המספר יש מחלוקת רק עם הגרסה "sunt, qui duos tantum ... dicant" (2.33.3), ועם פיסו אצל ליוויוס 2.58.1: "numero etiam additos tres, perinde ac duo antea fuerint, Piso auctor est" (כלומר המספר עלה לחמישה רק ב-471).
+  - **התיקון:** "המקורות חלוקים על הדרך שבה נבחרו ועל חלק מהשמות. על המספר הסופי, חמישה, הם מסכימים, חוץ מהגרסאות ב-2.33.3 וב-2.58.1."
+- **130:**
+  1. הרשימה במראה של solarspell כוללת עוד שתי פרובינקיות שהטענה משמיטה: "203 BC – Gallia Cisalpina" ו-"167 BC – Illyricum". צריך להחליט מה עושים בהן בצעד של שנת 100.
+  2. "זזות בכמה שנים" מקטין את הפער. אצל ולייוס סיציליה נעשתה פרובינקיה רק "post annos ferme duos et quinquaginta captis Syracusis" (2.38.2), כלומר בערך ב-211, ולא ב-241: פער של 30 שנה. מקדוניה היא 167 בפריוכה 45, ו-146 ברשימה: פער של 21 שנה.
+  - **התיקון:** "השנים אצל ליוויוס, ולייוס והרשימה המודרנית שונות, לפעמים בעשרות שנים (סיציליה 241 או 211; מקדוניה 167 או 146)."
+- **134:** "מת בכלא" לא מדויק. בפריוכה 67 כתוב "in carcere necatus est", כלומר "הומת בכלא".
+- **135:** בפריוכה 67 הניצחון באראוסיו שייך לקימברים בלבד: "Ab isdem hostibus [= Cimbris] ... uicti ... apud Arausionem". הטאוטונים מצטרפים רק אחר כך: "reuersique in Galliam in Veliocassis se Teutonis coniunxerunt".
+  - **התיקון:** "הקימברים ניצחו באראוסיו (פריוכה 67). אחר כך הצטרפו אליהם הטאוטונים, ושני העמים הובסו..."
+- **148:** "ἐλευθέριοι" אין פירושו "חופשיים" (ἐλεύθεροι), אלא "בעלי רוח של בני חורין, נדיבים". פרין מתרגם "free-minded".
+  - **התיקון:** "שיהיו בעלי רוח של בני חורין, מסתפקים בשלהם ומתונים".
+  - זה חשוב בפרק שעוסק ב"שמירת החירות": פלוטרכוס לא מדבר כאן על חירות מדינית.
+- **150:** הציטוט מדויק, אבל ההיסק לא נובע ממנו. המשפט מתאר את **האמצעי** שבו ליקורגוס כפה את החוקה: "μήτε ὅπλων δεηθέντα μήτε βίας τινός, ὡς Λυκοῦργος ἐπὶ τὸν δῆμον ἦγε τοὺς ἀρίστους". זה רמז לשלושים האצילים החמושים באגורה ("τριάκοντα τοὺς πρώτους ἐκέλευσε μετὰ τῶν ὅπλων ἕωθεν εἰς ἀγορὰν προελθεῖν", ליקורגוס 5.4).
+  - **התיקון:** לנסח "בלי נשק ובלי כוח, לא כמו ליקורגוס, שהוביל את האצילים נגד העם". אם רוצים לומר שפלוטרכוס רואה בספרטה אריסטוקרטיה, לבסס את זה על ליקורגוס 29.6: "σφοδροτέραν ἐποίησε τὴν ἀριστοκρατίαν".
+- **173:** קרתגו נהרסה ב-146, זה נכון. אבל המקורות של התיק עצמו מספרים על מושבה במקום ב-122:
+  - פריוכה 60: "una in solo dirutae Carthaginis, quo ipse triumuir creatus coloniam deduxit".
+  - ולייוס 2.7.8: "Prima autem extra Italiam colonia Carthago condita est".
+  - פלוטרכוס, גאיוס גרקכוס 11.1: יונוניה.
+  - **התיקון:** הכרטיס צריך להזכיר את המושבה של גאיוס גרקכוס. ההחלטה לא לסמן עיר בשנת 100 יכולה להישאר.
+- **186:** הרשימה של ערי היבשה חסרה. אין בה את רוברטו (ונציאנית 1416–1509), ואין בה את הכיבושים של 1508: טריאסטה, גוריציה, פורדנונה ופיומה (ראו 160).
+- **197:** הונגריה לא הייתה חברה ודאית בליגה. ויקיפדיה: "Vladislaus II, King of Hungary (invited to join)", ודלמטיה הובטחה לה רק "if it joined the alliance" ([League of Cambrai](https://en.wikipedia.org/wiki/League_of_Cambrai)). בריטניקה לא מזכירה את הונגריה ([Britannica](https://www.britannica.com/print/article/90599)).
+  - **התיקון:** לא `enemy`. בכרטיס לכתוב "הוזמנה לליגה; דלמטיה הובטחה לה אם תצטרף". כך גם לגבי סבויה וקפריסין.
+- **200:**
+  1. חסרות גאליה הקיסאלפינית ואיליריקום (ראו 130).
+  2. "פרובינקיות משלמות מס" לא נכון לכל ספרד. אצל ולייוס 2.38.4: "varie possessa et saepe amissa partibus, universa ductu Augusti facta stipendiaria est". לכן אסור לצבוע את כל חצי האי.
+- **202:** הפריוכה 66 לא קוראת לבוקוס "בעל ברית". אצל סלוסטיוס, יוגורתה 104.5, הסנאט עונה לשליחיו: "foedus et amicitia dabuntur, quom meruerit". זו הבטחה מותנית, שהתקיימה כשמסר את יוגורתה (פריוכה 66).
+  - **התיקון:** להוסיף את המקור הזה, ולציין שה-`ally` הוא היסק. למסיליה מתאים יותר "ידידה ומוגנת": "in auxilium Massiliensium" (פריוכה 60).
+- **210:** "פחות ממחצית" לא תמיד נכון. בקצה הטווח זה בדיוק מחצית: מ-1297 עד 1519 הן 222 שנה, ומ-493 עד 49 הן 444.
+  - **התיקון:** "בערך מחצית, או פחות".
+- **212:** את השליטה ביוון מקיאוולי כן מספר, בד א 6: "avendosi sottomessa quasi tutta la Grecia, mostrò ... il debile fondamento suo". את מסניה הוא לא מזכיר. חיפשתי "Messen" בכל קבצי "הדיונים" ולא מצאתי.
+  - **התיקון:** להשאיר בקטע "מה מקיאוולי לא מספר" רק את מסניה. את השליטה ביוון לתאר כמשהו שמקיאוולי עצמו מביא בפרק הבא.
+- **217:** "סותר" חזק מדי. "הנסיך" 12 מדבר במפורש על התקופה שלפני הפנייה ליבשה: "mentrechè feciono guerra loro propri, che fu avanti che si volgessino con l'imprese in terra". ד א 6 לא מציין תקופה.
+  - **התיקון:** "'הנסיך' 12 מסבך את ד א 6", ולא "סותר".
+
+**לא אומת**
+
+- **203:** הטענה עצמה מודה שאין לה מקור, למי עבר השלטון בנומידיה אחרי יוגורתה. גם אני לא מצאתי מקור עתיק מקומי שאומר את זה.
+
+##### תוספות מקור (הטענה נכונה, אבל חסר בה מקור)
+
+- **115 ו-209:** "זכות הערעור שייכת לכל אזרח" לא עולה מהמקומות שצוטטו. ב-3.45.8 איקיליוס אפילו מייחס אותה לפלבס ("plebi Romanae"). המקור הנכון הוא ליוויוס 3.56.10–12: אפיוס קלאודיוס, פטריקי, דורש "communi iure civitatis civem Romanum" ומכריז "se provocare ad populum".
+- **136:** אצל ליוויוס הביטול מסופר בשנת הקונסולות של מ' פולוויוס (189), רגע לפני הבחירות ל-188: "quia iam in exitu annus erat ... creavit consules M. Valerium Messalam et C. Livium Salinatorem" (38.35.1). "188" הוא התאריך המודרני המקובל. לא הצלחתי לאמת אותו ממקור חיצוני (הדף נחסם).
+- **142:** המשפט "מקיאוולי משתמש במספר של ליוויוס" נשען בפועל על ד א 2: "Sparta le osservò più che ottocento anni" ו-"fece uno stato che durò più che ottocento anni". צריך להפנות לשם.
+- **154:** השנה 369 לייסוד מסנה מופיעה אצל פאוסניאס 4.27.9: "Δυσκινήτου μὲν Ἀθήνῃσιν ἄρχοντος, τρίτῳ δὲ ἔτει τῆς δευτέρας καὶ ἑκατοστῆς Ὀλυμπιάδος" (אולימפיאדה 102.3, כלומר 370/369).
+- **205:** נכון שבד א 5–6 אין אפורים. אבל בד א 9 מקיאוולי כן מזכיר אותם ("ammazzato dagli Efori spartani"; קליאומנס "fece ammazzare tutti gli Efori"). ובד א 2 הוא כותב שליקורגוס נתן חלק "ai Re, agli Ottimati e al Popolo". שני הדברים טובים לכרטיס.
+- **129 ו-201:** להוסיף שחוק שודדי הים מ-101–100 (דלפי וקנידוס) מזכיר את קיליקיה. H. Stuart Jones, "A Roman Law Concerning Piracy", JRS 16 (1926): "Cilicia ... appears below in B 8", והחוק מתוארך ל-"101-100 B.C." (עמ' 170; [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2451211FC56906D80DB5C9DFD6204D96/S0075435800041083a.pdf/roman_law_concerning_piracy.pdf)). זה תומך באזור מקווקו עם סימן שאלה. לא קראתי את שורה B 8 עצמה.
+- **199:** "עד אחרי 91–89" אין לו מקור בתיק. מה שיש: ולייוס 2.16.4, "Paulatim deinde recipiendo in civitatem", ופריוכה 80 (87), "Italicis populis a senatu ciuitas data est".
+
+---
+
+#### 2. שיטה ומגבלות
+
+**מה נפתח בפועל:**
+
+- **ליוויוס, לטינית** (`phi0914.phi001.perseus-lat2`, חולץ עם `extract.py`): 2.8, 2.33, 2.58, 3.30, 3.37, 3.45, 3.55, 3.56, 32.27–28, 38.28–38.42, 45.18, 45.29. ל-3.30 השוויתי גם לתרגום eng1, eng2 ו-eng3.
+- **הפריוכות** 20, 45, 59, 60, 61, 62, 63, 66, 67, 68, 71, 72, 74, 80, 109, וגם **ולייוס 1–2**: הורדתי בעצמי מ-[cltk/latin_text_latin_library](https://github.com/cltk/latin_text_latin_library).
+- **קיקרו, "על החוקים" 3.16** (בדיקה נקודתית).
+- **יוונית** (Perseus מקומי, [PerseusDL/canonical-greekLit](https://github.com/PerseusDL/canonical-greekLit)):
+  - ד"ה 6.87–89
+  - פוליביוס 6.10, 6.14, 6.16, 6.48, 6.50
+  - אריסטו, פוליטיקה 1270b ו-1271a–b, לפי שורות בקר
+  - פלוטרכוס: ליקורגוס 5.4–6, 29.6, 31.1 (יוונית ופרין); השוואת ליקורגוס ונומה 4.4–4.8 (יוונית ופרין); פילופוימן 16.5–6; גאיוס גרקכוס 10–13 (eng1)
+  - תוקידידס 1.18.1, 1.19.1, 1.87, 1.101.2, 2.9.2–3, 4.53.2
+  - הרודוטוס 7.234.2, 9.10.1, 9.28.2
+  - קסנופון, חוקת הלקדמונים 8.3
+  - פאוסניאס 4.27
+- **סלוסטיוס, יוגורתה 104.5** (`phi0631.phi002`, לטינית).
+- **מקיאוולי:** `~/.atlas-cache/src/machiavelli/` (ד א 1–2, 5, 6, 9, 37; ד ג 31; חיפושים בכל הקבצים). "הנסיך" 3 ו-12 מתוך `classics-reader/.../03.conllu` ו-`12.conllu`.
+- **פליאדס:** כל 40 המספרים בטענות 152–177 נבדקו מול `pleiades-places.csv` המקומי, כולל המספרים שנפסלו (570575, 471900, 981551, 507447, 511429). כל הקואורדינטות זהות למאגר (סטייה של 0.000–0.001 ק"מ), וכל רמות הדיוק והציטוטים מהתיאורים נכונים.
+- **GeoNames:** כל הנקודות בטענות 158–167 ו-169 זהות ל-`cities.json` (סטייה 0.000 ק"מ). מונמבסיה באמת חסרה שם: הקרובה ביותר היא Géfyra, במרחק 1.5 ק"מ.
+- **חישובים** (haversine, R=6371.0088): כל המרחקים והכיוונים בטענות 131, 158, 161, 169 ו-213 (ברגמו–פמגוסטה) יצאו זהים לטענות, עד הספרה העשרונית. גם כל החשבון של השנים בטענות 138–141, 143 ו-210 נבדק.
+- **רשת:**
+  - [solarspell, Roman province](https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/r/Roman_province.htm)
+  - [Wikiwand, Great Council of Venice](https://www.wikiwand.com/en/Great_Council_of_Venice)
+  - [Wikipedia, Domini di Terraferma](https://en.wikipedia.org/wiki/Domini_di_Terraferma)
+  - [History Walks in Venice](https://historywalksvenice.com/list/chronology-of-major-venetian-state-institutions/)
+  - [Britannica, League of Cambrai](https://www.britannica.com/print/article/90599)
+  - [Wikipedia, League of Cambrai](https://en.wikipedia.org/wiki/League_of_Cambrai)
+  - [Wikipedia, Battle of Cadore](https://en.wikipedia.org/wiki/Battle_of_Cadore)
+  - [List of Podestà of Rovereto](https://en.wikipedia.org/wiki/List_of_Podest%C3%A0_of_Rovereto)
+  - [Britannica, Rovereto](https://www.britannica.com/place/Rovereto)
+  - [Britannica, Caterina Cornaro](https://www.britannica.com/print/article/137873)
+  - [Britannica, Francesco Foscari](https://www.britannica.com/biography/Francesco-Foscari)
+  - [Jones 1926, JRS](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2451211FC56906D80DB5C9DFD6204D96/S0075435800041083a.pdf/roman_law_concerning_piracy.pdf)
+  - [CSAD, הרשומה של עותק קנידוס](https://change.csad.ox.ac.uk/inscriptions/item/item-6.2246): לא אומרת דבר על קיליקיה.
+
+**מה נחסם או לא נבדק:**
+
+- **שני דפים נחסמו** (בקשת ההרשאה לא נענתה בזמן):
+  - [Cambridge, "Rome, Pamphylia and Cilicia, 133–70 BC"](https://www.cambridge.org/core/journals/journal-of-roman-studies/article/abs/rome-pamphylia-and-cilicia-13370-bc/51CDA88670DB806F4A2A39AC556417BC)
+  - [Wikipedia, Philopoemen](https://en.wikipedia.org/wiki/Philopoemen)
+  - לכן לא אומתו ממקור חיצוני מעמד קיליקיה ב-100 ושנת 188.
+- **הערת העורך 42 בשלם (עמ' 18)**, שעליה נשענת השנה 107 בטענה 138: לא ניתן לבדיקה כאן. ולייוס 2.11.2 מאשר שמריוס נבחר לקונסול בשנה השלישית של מלחמת יוגורתה, אבל בלי שנה מוחלטת.
+- **טענות שנשענות על 1–106** (180–197, 208, 214): בדקתי רק שהן עקביות עם המקורות שהטענות האלה מצטטות, ופתחתי בעצמי את המקורות העיקריים (תוקידידס 2.9.2, בריטניקה וויקיפדיה על קמבריי, Cornaro, Foscari, History Walks). את טענות 66–106 עצמן בודק הבודק האחר.
+- **ההיסק בטענה 123**, שהפרטורים החדשים נשלחו לסיציליה ולסרדיניה: לא אומת, כפי שהטענה עצמה אומרת.
+
+---
+
+#### 3. טבלה
+
+| # | הכרעה | מה לא בסדר | המקור שנבדק בפועל |
+|---|---|---|---|
+| 107 | נכון | הציטוט מדויק. | ליוויוס 2.33.1 (Perseus lat2) |
+| 108 | נכון | מדויק. אפשר להוסיף את גרסת פיסו: "numero etiam additos tres, perinde ac duo antea fuerint" (2.58.1). | ליוויוס 2.33.2–3, 2.58.1 |
+| 109 | נכון חלקית | השמות והקוריות נכונים ("Λεύκιον Ἰούνιον Βροῦτον καὶ Γάιον Σικίννιον Βελλοῦτον ... Γάιον καὶ Πόπλιον Λικιννίους καὶ Γάιον Οὐισκέλλιον Ῥοῦγαν"). אבל גם אצל ליוויוס נבחרו בסוף חמישה, ובהם סיקיניוס (2.33.2). המחלוקת היא על הדרך ועל חלק מהשמות, לא על המספר. | ד"ה 6.89.1–2; ליוויוס 2.33.2 |
+| 110 | נכון | הדובר הוא ברוטוס (6.87.1: "Βροῦτος ἐπέσχε"). הציטוט מדויק. | ד"ה 6.87.1–3 |
+| 111 | נכון | "per secessionem plebis ... consulatum inierant", כלשונו. | ליוויוס 2.33.3 |
+| 112 | נכון | "tribuniciam potestatem, munimentum libertati". | ליוויוס 3.37.5 |
+| 113 | נכון | בפי איקיליוס (3.45.4–6). "plebi Romanae" הוא דאטיבוס ל-"ademistis" ("לקחתם מהפלבס"). התרגום סביר. | ליוויוס 3.45.4–8 |
+| 114 | נכון | "unicum praesidium libertatis". | ליוויוס 3.55.4 |
+| 115 | נכון (עם תוספת מקור) | "לכל אזרח" לא עולה מ-3.45.8, שמייחס את זכות הערעור לפלבס. המקור הנכון: 3.56.10–12, אפיוס הפטריקי "communi iure civitatis civem Romanum ... se provocare ad populum". | ליוויוס 3.45.8, 3.56.4–13, 2.8.2 |
+| 116 | נכון | מדויק. "id" הוא הטריבונט הקיים, כלומר חמישה: פוסטר כותב "the existing tribunate". הטענה משמיטה סיבה נוספת: "quinquennium elusi essent". | ליוויוס 3.30.5–7, lat ו-eng1–3 |
+| 117 | נכון | "ἐὰν εἷς ἐνίστηται τῶν δημάρχων ... ἀλλʼ οὐδὲ συνεδρεύειν". | פוליביוס 6.16.4–5 |
+| 118 | נכון | "μόνος ὁ δῆμος κύριος"; "θανάτου δὲ κρίνει μόνος". | פוליביוס 6.14.4, 6.14.6 |
+| 119 | נכון | "Post duodeviginti annos in Bagiennis Eporedia, Mario sextum Valerioque Flacco consulibus". | ולייוס 1.15.5 (Latin Library) |
+| 120 | נכון | שני הציטוטים מדויקים. 90 מאושר גם אצל ולייוס 2.15.1: "L. Caesare et P. Rutilio consulibus". | פריוכות 71, 72; ולייוס 2.15.1 |
+| 121 | נכון | CCCXCIIII milia CCCXXXVI (פריוכה 63) ו-DCCXXXVI (פריוכה 60). בפריוכה 62 אין מפקד. | פריוכות 60, 62, 63 |
+| 122 | נכון | כלשונו. | ולייוס 2.38.2 |
+| 123 | נכון | הציטוטים מדויקים. ההיסק על סיציליה וסרדיניה לא אומת, כפי שהטענה עצמה אומרת. | ולייוס 2.38.2; פריוכה 20 |
+| 124 | נכון | מדויק. ההגרלה של שתי ספרד היא ב-32.28.2 ("Hispanias Sempronius citeriorem, Helvius ulteriorem"), ולא ב-32.28.11. | ליוויוס 32.27.6, 32.28.2, 32.28.11; ולייוס 2.38.4 |
+| 125 | נכון | כל הציטוטים מדויקים. פורקיוס הוא קונסול 114, דרוסוס קונסול 112. | פריוכות 45, 63; ליוויוס 45.18.1, 45.29.4 |
+| 126 | נכון | כלשונו. | ולייוס 2.38.2 |
+| 127 | נכון | בפריוכה הכתיב "Perperna", ואצל ולייוס "Perpenna". | פריוכה 59; ולייוס 2.38.5 |
+| 128 | נכון | כלשונו. גם ולייוס 1.15.4: "Carthagoque ... prima ... extra Italiam colonia". | פריוכה 61; ולייוס 1.15.4–5, 2.7.8 |
+| 129 | נכון | הציטוט מדויק, ו-"64 BC – Cilicia et Cyprus" מופיע ברשימה. להוסיף את Jones 1926 (חוק משנת 101–100 שמזכיר את קיליקיה). | פריוכה 68; solarspell; Jones, JRS 16 |
+| 130 | נכון חלקית | הרשימה כוללת גם "203 BC – Gallia Cisalpina" ו-"167 BC – Illyricum". הפער בשנים מגיע ל-30 שנה (סיציליה 241 או 211 אצל ולייוס) ול-21 (מקדוניה 167 או 146), לא "כמה שנים". | solarspell; ולייוס 2.38.2; פריוכה 45 |
+| 131 | נכון | חושב מחדש: 1,535.6 (258.9°), 1,278.4 (99.0°), 789.3, 576.5, 2,770.3, 3,479.8. | פליאדס 347036492, 256128, 550812, 246347, 315248, 648789 |
+| 132 | נכון | כלשונו. | פריוכה 60 |
+| 133 | נכון | "Aeduorum agros, sociorum populi R.". | פריוכה 61 |
+| 134 | נכון חלקית | "in carcere necatus est" פירושו "הומת בכלא", לא "מת". | פריוכות 66, 67 |
+| 135 | נכון חלקית | אראוסיו: "Ab isdem hostibus" (הקימברים). הטאוטונים הצטרפו אחר כך: "in Veliocassis se Teutonis coniunxerunt". אקווה סקסטיאה: "Teutonis et Ambronibus" (פריוכה 68). | פריוכות 67, 68 |
+| 136 | נכון | הציטוט מדויק. השנה: אצל ליוויוס זו שנת הקונסולות של פולוויוס (189), לפני הבחירות ל-188 (38.35.1). 188 לא אומת חיצונית. | ליוויוס 38.34.9, 38.35.1 |
+| 137 | נכון | כל ארבעת הציטוטים מדויקים. בליקורגוס 29.6 כתוב גם "δεκατεσσάρων βασιλέων". | פלוטרכוס, ליקורגוס 29.6, השוואה 4.5; תוקידידס 1.18.1; פוליביוס 6.10.11 |
+| 138 | נכון | 376, 402, 460: החשבון נכון. ולייוס 2.49.1 ופריוכה 109 כלשונם. "107 לפי הערת העורך 42": לא ניתן לבדיקה כאן. | ולייוס 2.49.1; פריוכה 109 |
+| 139 | נכון | 816–822, 786–793, 341–347, 190–222: החשבון נכון. | חישוב; History Walks (697 "according to tradition"; אורסו 726) |
+| 140 | נכון | "between 1172 and 1797"; "Treaty of Campo Formio: 17 October 1797". 1,100: נכון. | Wikiwand; Wikipedia, Domini di Terraferma |
+| 141 | נכון | 444–445 ו-190–222: החשבון נכון. מ-1172 (341–347) ונציה עדיין קצרה מרומא (376–460), ולכן ההיסק "רק מהדוכס" עומד. | חישוב |
+| 142 | נכון (עם תוספת מקור) | אין לוונציה מספר שנים בקבצים, וחיפוש שלי מאשר את זה. את "המספר של ליוויוס" צריך לעגן בד א 2: "più che ottocento anni" (פעמיים). | `1-1.txt`; חיפוש בכל הקבצים |
+| 143 | נכון | 278–284 שנה. | חישוב |
+| 144 | נכון | כלשונו. | פוליביוס 6.50.1–4 |
+| 145 | נכון | כלשונו ("ἐν ὀλίγῳ χρόνῳ"). | פוליביוס 6.50.5–6 |
+| 146 | נכון | "προνοηθῆναι καθάπαξ οὐδέν"; הסופרלטיבים מדויקים. | פוליביוס 6.48.6–8 |
+| 147 | נכון | הקטע פותח את 1271b, שורות 2–4. | אריסטו, פוליטיקה 1271b |
+| 148 | נכון חלקית | "ἐλευθέριοι" פירושו "בעלי רוח של בני חורין" (פרין: "free-minded"), לא "חופשיים". | ליקורגוס 31.1 (יוונית ו-eng2) |
+| 149 | נכון | מדויק. התשובה הארוכה נדרשת "πρὸς ἀνθρώπους" ששמים את הטוב בעושר. | השוואה 4.7–4.8 |
+| 150 | נכון חלקית | המשפט מתאר את כפיית הסדר "μήτε ὅπλων ... μήτε βίας" (ראו ליקורגוס 5.4), ולא את "מי שומר". ההיסק צריך לעבור לליקורגוס 29.6. | השוואה 4.8; ליקורגוס 5.4, 29.6 |
+| 151 | נכון | בד א 5 אין שם של מקור. | `1-2.txt` |
+| 152 | נכון | זהה למאגר (0.000 ק"מ). | פליאדס [570685](https://pleiades.stoa.org/places/570685) |
+| 153 | נכון | זהה. | פליאדס 570406, 570480 |
+| 154 | נכון (עם תוספת מקור) | הקואורדינטות זהות, ו-"Modern Mt. Vurkano" מופיע בתיאור. מסנה רחוקה 1.2 ק"מ מההר. את 369 לעגן בפאוסניאס 4.27.9 (אולימפיאדה 102.3). | פליאדס 570318, 570479; פאוסניאס 4.27.9 |
+| 155 | נכון | זהה. | פליאדס 570400, 570733, 570268 |
+| 156 | נכון | זהה. 570575 היא "Pellana" בלקוניה (37.21, 22.33). | פליאדס; תוקידידס 2.9.2 |
+| 157 | נכון | זהה. | פליאדס 570106, 638356144 |
+| 158 | נכון | 0.266 ק"מ. | פליאדס 445782427; GeoNames "Venice" |
+| 159 | נכון | כל 14 הנקודות זהות ל-GeoNames (פדובה רשומה שם כ-"Padua"). | `cities.json` |
+| 160 | **שגוי** (בחלקו) | הקואורדינטות זהות. אבל רוברטו ("from 1416 until 1509 ... belonged to the Serenissima") וטריאסטה (נכבשה ב-1508, שביתת הנשק "on 6 June 1508") לא היו שכנות. מילאנו, מנטובה ופרארה נכונות. | GeoNames; Wikipedia, Podestà of Rovereto; Britannica, Rovereto; Wikipedia, Battle of Cadore |
+| 161 | נכון | 13.5 ק"מ (312.7°), 28.5 ק"מ. | GeoNames; חישוב |
+| 162 | נכון | זהה. | GeoNames |
+| 163 | נכון | זהה ("Argostólion"). ההסתייגות במקומה. | GeoNames |
+| 164 | נכון | נאפליון זהה. מונמבסיה חסרה ב-GeoNames; Géfyra נמצאת 1.5 ק"מ ממנה. התיאור בפליאדס מדויק. | GeoNames; פליאדס 109466300 |
+| 165 | נכון | זהה. | GeoNames |
+| 166 | נכון | זהה. | GeoNames |
+| 167 | נכון | זהה. | GeoNames |
+| 168 | נכון | זהה. | פליאדס 347036492 |
+| 169 | נכון | rough אומת. 0.662 ק"מ. | פליאדס 462503; GeoNames "Siracusa" |
+| 170 | נכון | "comes under Roman control in 238 BC", כלשונו. 471900 הוא Capo Sant'Elia. | פליאדס 471899, 471900 |
+| 171 | נכון | זהה. 981551 אכן rough. | פליאדס |
+| 172 | נכון | התיאור כלשונו. | פליאדס 246347, 148127 |
+| 173 | נכון חלקית | הקואורדינטות והתיאורים נכונים. חסרה המושבה של גרקכוס על קרתגו (122). | פליאדס; פריוכה 60; ולייוס 2.7.8; פלוטרכוס, גאיוס גרקכוס 10–11 |
+| 174 | נכון | זהה. | פליאדס 491741 |
+| 175 | **שגוי** (בחלקו) | פרגמון נכון. 507447 אכן "unlocated", 24 ק"מ מפרגמון. אבל לאפסוס יש רשומה ראשית: 599612, "Ephesus/Arsinoe(ia)", precise, 0.10 ק"מ מהתיאטרון. | פליאדס 550812, 507447, 599612, 818256726 |
+| 176 | נכון | זהה. 511429 רחוקה 586 ק"מ מטרסוס של קיליקיה. | פליאדס 648789, 511429 |
+| 177 | נכון | זהה. | פליאדס 590030 |
+| 178 | נכון | היסק סביר. | — |
+| 179 | נכון | היסק, והמלצה. | — |
+| 180 | נכון | עקבי. קיתרה: "Λακεδαιμόνιοι δ’ εἰσὶ τῶν περιοίκων". | תוקידידס 4.53.2 |
+| 181 | נכון | "οἱ τῶν παλαιῶν Μεσσηνίων ... ἀπόγονοι". | תוקידידס 1.101.2 |
+| 182 | נכון | "Πελοποννήσιοι μὲν οἱ ἐντὸς Ἰσθμοῦ πάντες ... Μεγαρῆς, Βοιωτοί"; ובלי מס: 1.19.1. | תוקידידס 2.9.2, 1.19.1 |
+| 183 | נכון | "τούτοις δὲ ἐς ἀμφοτέρους φιλία ἦν". | תוקידידס 2.9.2 |
+| 184 | נכון | ההצבעה ב-1.87 (שנת 432). | תוקידידס 1.87.1–6 |
+| 185 | נכון | — | — |
+| 186 | נכון חלקית | חסרות רוברטו (1416–1509) והכיבושים של 1508 (טריאסטה, גוריציה, פורדנונה, פיומה). | ראו 160 |
+| 187 | נכון | "formed Dec. 10, 1508"; לואי ה-12 חבר בליגה. | Britannica, League of Cambrai; "הנסיך" 3 |
+| 188 | נכון | מקסימיליאן "took Verona, Vicenza, and Padua". | Britannica |
+| 189 | נכון | יוליוס "reclaim the Romagna cities". | Britannica |
+| 190 | נכון | "to the Marquisate of Mantua: Peschiera, Asola, and Lonato"; "to the Duchy of Ferrara: Polesine, Este, and Scodosia di Montagna". | Wikipedia, League of Cambrai |
+| 191 | נכון | אף אחד משני המקורות לא מזכיר את פירנצה. `neutral` הוא היסק. | Britannica; Wikipedia |
+| 192 | נכון | עקבי עם 92–96 (טריאסטה בתוך איסטריה, ראו 160). | — |
+| 193 | נכון | עקבי עם 102. | — |
+| 194 | נכון | עקבי עם 98–99. | — |
+| 195 | נכון | עקבי עם 99. | — |
+| 196 | נכון | עקבי עם 93. | — |
+| 197 | נכון חלקית | הונגריה רק "invited to join", ודלמטיה הובטחה לה "if it joined the alliance". נאפולי נכון: פרדיננד "received back territory in Apulia ... including the port of Brindisi". | Wikipedia, League of Cambrai; Britannica |
+| 198 | נכון | — | — |
+| 199 | נכון | התפקיד נכון. ל-"91–89" אין מקור בתיק. ולייוס 2.16.4: "Paulatim deinde recipiendo in civitatem"; פריוכה 80: "Italicis populis a senatu ciuitas data est". | ולייוס 2.16.4; פריוכה 80 |
+| 200 | נכון חלקית | חסרות קיסאלפינה ואיליריקום. ספרד הוחזקה רק בחלקה: "varie possessa et saepe amissa partibus". | solarspell; ולייוס 2.38.1, 2.38.4 |
+| 201 | נכון | החלטה סבירה. חוק שודדי הים מ-101–100 מזכיר את קיליקיה. | Jones 1926, עמ' 166, 170 |
+| 202 | נכון חלקית | אין בפריוכה 66 "בעל ברית" לבוקוס. סלוסטיוס: "foedus et amicitia dabuntur, quom meruerit". | פריוכות 60, 61, 66; סלוסטיוס, יוגורתה 104.5 |
+| 203 | לא אומת | כפי שהטענה עצמה אומרת. | — |
+| 204 | נכון | — | — |
+| 205 | נכון (עם תוספת) | אין אפורים בד א 5–6. אבל הם מופיעים בד א 9, ובד א 2 כתוב "ai Re, agli Ottimati e al Popolo". | `1-2.txt`, `1-3.txt`, `1-1.txt` |
+| 206 | נכון | בדיקה נקודתית: "γίνονται δʼ ἐκ τοῦ δήμου παντός"; "Quare nec ephori ..."; "σφοδροτέραν ἐποίησε τὴν ἀριστοκρατίαν"; "εἰκὸς δὲ καὶ τὴν τῆς ἐφορείας δύναμιν ...". | אריסטו 1270b; קיקרו, על החוקים 3.16; ליקורגוס 29.6; קסנופון, חל"ק 8.3 |
+| 207 | נכון | "ἀνδρῶν ὀκτακισχιλίων μάλιστα"; "οὐδὲ χίλιοι"; "ψιλοὶ τῶν εἱλώτων πεντακισχίλιοι καὶ τρισμύριοι". | הרודוטוס 7.234.2, 9.28.2; אריסטו 1270a |
+| 208 | נכון | "1297: The Serrata ..."; "1423: The Concio formally abolished". 1323 ו-1390: בבדיקה של הבודק האחר. | History Walks |
+| 209 | נכון (עם תוספת מקור) | כמו 115: לעגן בליוויוס 3.56.10–12. | ליוויוס 3.56 |
+| 210 | נכון חלקית | בקצה הטווח זה בדיוק מחצית (222 מול 444). לכתוב "בערך מחצית או פחות". | חישוב |
+| 211 | נכון | ד א 6 ("rovina del vivere libero"), ד א 5 ("rovina di Roma"), ד א 37 ("mai fu poi libera"). | `1-2.txt`, `1-9.txt` |
+| 212 | נכון חלקית | מקיאוולי כן מספר על השליטה ביוון: "avendosi sottomessa quasi tutta la Grecia" (ד א 6). לא מספר רק על מסניה. | `1-2.txt`; חיפוש "Messen" |
+| 213 | נכון | 2,353.9 ק"מ; "monarchia simile alla romana", כלשונו. | GeoNames; `3-9.txt` |
+| 214 | נכון | בכפוף לבודק של 101–106. בדיקה נקודתית: "forced the queen to abdicate (1489)"; "The Venetians won Brescia in 1426". | Britannica, Cornaro; Britannica, Foscari |
+| 215 | נכון | ראו 144–149. | פוליביוס; פלוטרכוס |
+| 216 | נכון | "credo ch'e' sia necessario seguire l'ordine romano". | `1-2.txt` |
+| 217 | נכון חלקית | הציטוטים מדויקים, אבל "סותר" חזק מדי: "הנסיך" 12 מדבר על "avanti che si volgessino con l'imprese in terra". | `1-2.txt`; `12.conllu` |
