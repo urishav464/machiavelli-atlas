@@ -1,7 +1,6 @@
-# Shalem pages for chapter 38, from the project's chapter summary. Empty = not known yet: the line then shows no page.
-P38A = ''   # the plague and the Latins
-P38B = ''   # Valentino's passage
-P38C = ''   # Pisa and Arezzo
-CH = ''     # the whole chapter, e.g. 'עמ׳ 84–86'
-# Each P is a full label, e.g. 'עמ׳ 84'.
+# Shalem pages for chapter 38, from the project's chapter summary (claude/דיונים-ספר-א-פרק-38-הרפובליקות-החלשות.md).
+P38A = 'עמ׳ 87'      # the plague and the Latins
+P38B = 'עמ׳ 88'      # Valentino's passage
+P38C = 'עמ׳ 88–89'   # Pisa and Arezzo
+CH = 'עמ׳ 87–90'
 def tr(pg): return '(תרגום חופשי' + (', ' + pg if pg else '') + ')'
