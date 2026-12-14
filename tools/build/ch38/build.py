@@ -1,9 +1,10 @@
-"""Assemble ch/05.js from the story fragments (s0..s3), geo.py (lines from the checked supplementary sheet)
+"""Assemble ch/38.js from the story fragments (s0..s3), geo.py (lines from the checked supplementary sheet)
 and head.py (chapter header and LADDER).
 usage (from the repo root): python3 tools/build/ch38/build.py ch/38.js
 Every fact in the fragments comes from the checked fact sheets (facts/ch38-*.md)."""
 import json, os, sys
 D = os.path.dirname(os.path.abspath(__file__)); OUT = sys.argv[1]
+sys.path.insert(0, D)   # the fragments import pages.py (the Shalem pages, filled in when known)
 def load(name):
     g = {}; exec(open(os.path.join(D, name), encoding='utf-8').read(), g); return g
 NSTORIES = 3
@@ -27,7 +28,7 @@ for si, g in enumerate(ns):
 J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
 src = ['/* אטלס הדיונים · ספר ראשון, פרק 38: נתוני הפרק. נבנה עם tools/build/ch38/build.py מתוך הקטעים שבתיקייה.',
  '   תיקי העובדות: facts/ch38-plague.md, facts/ch38-valentino.md, facts/ch38-pisa-arezzo.md, facts/ch3839-geo.md (כל אחד עם דוח בודק בנספח).',
- '   העמודים לפי האפיון בפרויקט. ציטוט בעברית רק מנוסח שלם שמופיע בסיכומי הפרויקט; כל השאר "תרגום חופשי" מהאיטלקית. */',
+ '   העמודים לפי סיכומי הפרקים בפרויקט. ציטוט בעברית רק מנוסח שלם שמופיע בסיכומי הפרויקט; כל השאר "תרגום חופשי" מהאיטלקית. */',
  'ATLAS.add(38, (function(){',
  'const PLACES = ' + J(PLACES) + ';',
  'const STORIES = ' + json.dumps(STORIES, ensure_ascii=False, indent=1) + ';',
