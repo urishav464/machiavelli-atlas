@@ -20,11 +20,16 @@ const pack = g => { const A = new Uint8Array(4194304), B = new Uint8Array(838860
 /* two height sheets: the whole region, and a close one around the camera */
 let base, near = null, want = '';
 async function init() { const [c, g] = sheet(2048, 4096), z = 4, x0 = 7, y0 = 4; await Promise.all([...have[4]].map(async k => { const [x, y] = k.split('/').map(Number), i = await pic(4, x, y); if (i) put(g, i, (x - x0) * 512, (y - y0) * 512); })); const [A, t] = pack(g); c.width = 1; base = {A, x:x0 / 16, y:y0 / 16, s:4 / 16}; U.uB.value = t; U.uBR.value.set(base.x, base.y, base.s); }
-async function detail(cx, cy, w) {
-  const lo = w * 360, z = lo <= 1.72 ? 9 : lo <= 3.4 ? 8 : lo <= 7.5 ? 7 : lo <= 18 ? 6 : 0, n = 2 ** z, x0 = Math.round(cx * n) - 2, y0 = Math.round(cy * n) - 2, k = [z, x0, y0].join(); if (k === want) return near && near.k === k ? near : null; want = k; if (!z) { near = null; U.uDR.value.set(9, 9, 1); return null; }
-  const [c, g] = sheet(2048, 4096);
+/* finished close sheets are kept (three at most), so going back to a view, or to one prepared ahead, costs nothing */
+const sheets = new Map();
+const build = async (k, z, x0, y0, n) => { const [c, g] = sheet(2048, 4096);
   await Promise.all([...Array(16)].map(async (_, i) => { const x = x0 + i % 4, y = y0 + (i >> 2); for (let q = z; q >= 6; q--) { const d = z - q, X = x >> d, Y = y >> d; if (!have[q] || !have[q].has(`${X}/${Y}`)) continue; const im = await pic(q, X, Y); if (!im) continue; const s = 512 >> d; put(g, im, (x - (X << d)) * s, (y - (Y << d)) * s, s, s, (i % 4) * 512, (i >> 2) * 512, 512, 512); break; } }));
-  const [A, t] = pack(g); c.width = 1; const o = {k, A, x:x0 / n, y:y0 / n, s:4 / n}; if (want !== k) { t.dispose(); return o; } near = o; if (U.uD.value) U.uD.value.dispose(); U.uD.value = t; U.uDR.value.set(o.x, o.y, o.s); return o;
+  const [A, t] = pack(g); c.width = 1; return {k, A, t, x:x0 / n, y:y0 / n, s:4 / n}; };
+async function detail(cx, cy, w, ahead) {
+  const lo = w * 360, z = lo <= 1.72 ? 9 : lo <= 3.4 ? 8 : lo <= 7.5 ? 7 : lo <= 18 ? 6 : 0, n = 2 ** z, x0 = Math.round(cx * n) - 2, y0 = Math.round(cy * n) - 2, k = [z, x0, y0].join(); if (!ahead) want = k; if (!z) { if (!ahead) { near = null; U.uDR.value.set(9, 9, 1); } return null; }
+  let p = sheets.get(k); if (p) sheets.delete(k); else p = build(k, z, x0, y0, n); sheets.set(k, p);
+  for (const [q, o] of sheets) { if (sheets.size <= 3) break; if (q !== want && q !== k && !(near && near.k === q)) { sheets.delete(q); o.then(o => o.t.dispose()); } }
+  const o = await p; if (ahead || want !== k) return o; near = o; U.uD.value = o.t; U.uDR.value.set(o.x, o.y, o.s); return o;
 }
 const val = (S, X, Y) => { const a = (X - S.x) / S.s * 2048 - .5, b = (Y - S.y) / S.s * 2048 - .5; if (a < 0 || b < 0 || a >= 2047 || b >= 2047) return -1; const i = a | 0, j = b | 0, t = a - i, v = b - j, k = j * 2048 + i, A = S.A; return mix(mix(A[k], A[k + 1], t), mix(A[k + 2048], A[k + 2049], t), v); };
 const hOf = v => v <= 14 ? 0 : ((v - 14) / 241) ** 2 * 4800, wetOf = v => Kit.sst(4, 11, v);          // metres; 0 = water, 1 = land
@@ -33,7 +38,7 @@ function view(cx, cy, w, sheetNear) { const km = kmOf(w, cy), ve = veOf(km), q =
   V.xz = (la, lo) => [(MX(lo) - cx) / w * 100, (MY(la) - cy) / w * 100]; V.ll = (x, z) => [LAT(cy + z / 100 * w), LON(cx + x / 100 * w)];
   V.at = (x, z) => { const X = cx + x / 100 * w, Y = cy + z / 100 * w; let v = sheetNear ? val(sheetNear, X, Y) : -1; if (v < 0) v = Math.max(0, val(base, X, Y)); return [hOf(v), wetOf(v)]; }; V.y = (x, z) => { const [h, l] = V.at(x, z); return (h * q + .3) * l; }; return V; }
 /* the view that holds a box of land, given the part of the screen that is free for it */
-function fit(b, asp, free) { const x0 = MX(b[0][1]), x1 = MX(b[1][1]), y0 = MY(b[1][0]), y1 = MY(b[0][0]), w = Math.max(x1 - x0, (y1 - y0) * asp / free, 42 / 40075); return [(x0 + x1) / 2, (y0 + y1) / 2, w]; }
+function fit(b, asp, free, min = 42) { const x0 = MX(b[0][1]), x1 = MX(b[1][1]), y0 = MY(b[1][0]), y1 = MY(b[0][0]), w = Math.max(x1 - x0, (y1 - y0) * asp / free, min / 40075); return [(x0 + x1) / 2, (y0 + y1) / 2, w]; }
 
 /* ---------- the ground itself ---------- */
 const U = {uB:{value:null}, uD:{value:null}, uO:{value:null}, uBR:{value:new T.Vector3()}, uDR:{value:new T.Vector3(9, 9, 1)}, uOR:{value:new T.Vector3(9, 9, 1)}, uOa:{value:0}, uC:{value:new T.Vector2()}, uW:{value:1}, uQ:{value:1}, uL:{value:new T.Vector3(-.58, .66, -.47).normalize()}, uSky:{value:new T.Color()}, uEye:{value:1}};
@@ -64,7 +69,7 @@ const FRAG = HEAD + `varying vec2 vM; varying vec3 vP; varying float vF; uniform
     vec2 b=(vM-uBR.xy)/uBR.z; float edge=smoothstep(0.,.03,b.x)*smoothstep(1.,.97,b.x)*smoothstep(0.,.02,b.y)*smoothstep(.75,.735,b.y);
     float far=max(smoothstep(uEye*1.35,uEye*2.3,vF),1.-edge); gl_FragColor=vec4(mix(c,uSky,far),1.); }`;
 U.uLod = {value:0}; U.uTex = {value:1e-5};
-const grid = (() => { const nx = 340, nz = 420, g = new T.PlaneGeometry(1, 1, nx, nz), P = g.attributes.position; for (let i = 0; i < P.count; i++) { const a = P.getX(i) * 2, b = -P.getY(i) * 2; P.setXYZ(i, a * mix(75, 200, a * a), 0, b < 0 ? b * mix(90, 330, b * b) : b * 110); } g.computeBoundingSphere(); return g; })();
+const grid = (() => { const [nx, nz] = matchMedia('(min-width:900px)').matches ? [340, 420] : [210, 260], g = new T.PlaneGeometry(1, 1, nx, nz), P = g.attributes.position; for (let i = 0; i < P.count; i++) { const a = P.getX(i) * 2, b = -P.getY(i) * 2; P.setXYZ(i, a * mix(75, 200, a * a), 0, b < 0 ? b * mix(90, 330, b * b) : b * 110); } g.computeBoundingSphere(); return g; })();
 const ground = new T.Mesh(grid, new T.ShaderMaterial({uniforms:U, vertexShader:VERT, fragmentShader:FRAG})); ground.frustumCulled = false;
 /* put the ground under this view */
 function set(cx, cy, w, ve, eye) { const km = kmOf(w, cy); U.uC.value.set(cx, cy); U.uW.value = w; U.uQ.value = 100 / km * ve / 1000; U.uEye.value = eye; const px = w * 360 <= 20 && near ? near.s / 2048 : base.s / 2048; U.uTex.value = Math.max(px * 1.1, w / 900); U.uLod.value = Math.max(0, Math.log2(w / 170 / px)); }

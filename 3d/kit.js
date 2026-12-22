@@ -97,7 +97,7 @@ function layer(V0, step, opt) {
   for (const id of X.plague || []) if (at[id]) haze(at[id], '#6f8a12', 26, 5, 9, .6);
   for (const id of [...(X.smoke || []), ...spots.filter(c => c.role === 'razed').map(c => c.id)]) if (at[id]) haze(at[id], '#3d3a38', 12, 10, 3.6, .6);
   /* a few trees, so that plains and hills read as land; only in close views */
-  if (F.km < 320) { const R = rnd(F.km + '' + F.cx), tr = []; for (let i = 0; i < 9000 && tr.length < 620; i++) { const x = (R() - .5) * 150, z = (R() - .55) * 190, q = F.at(x, z); if (q[1] < .9 || q[0] > 1500 || noise(x * .23 + 7, z * .23) * .8 + q[0] / 4000 < .5 || keep.some(k => Math.hypot(k[0] - x, k[1] - z) < k[2])) continue; tr.push([x, t.y(x, z), z, .5 + R() * .5]); }
+  if (F.km < 320) { const R = rnd(F.km + '' + F.cx), tr = []; for (let i = 0; i < 9000 && tr.length < (innerWidth < 900 ? 380 : 620); i++) { const x = (R() - .5) * 150, z = (R() - .55) * 190, q = F.at(x, z); if (q[1] < .9 || q[0] > 1500 || noise(x * .23 + 7, z * .23) * .8 + q[0] / 4000 < .5 || keep.some(k => Math.hypot(k[0] - x, k[1] - z) < k[2])) continue; tr.push([x, t.y(x, z), z, .5 + R() * .5]); }
     if (tr.length) { const im = new T.InstancedMesh(merge([[cyl, '#6b4a2e', 0, 0, 0, 0, .22, .5], [ball, '#6a9a4c', 0, 1, 0, 0, 1.25, 1.35], [ball, '#86b35c', .18, 1.35, .15, 0, .8, .8]]), paint, tr.length), m = new T.Matrix4(); tr.forEach(([x, y, z, s], i) => im.setMatrixAt(i, m.makeScale(s, s, s).setPosition(x, y - .1, z))); im.frustumCulled = false; G.add(im); } }
   for (const c of spots) shade.push([c.x, c.z, c.r * 1.15]);
   return {G, anchors, paths, shade, end:T0, tick:now => ticks.forEach(f => f(now)), dispose:() => trash(G)};
