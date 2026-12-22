@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8">
-<title>אטלס הדיונים בתלת־ממד: פרק 38</title>
-<meta name="claude:search" content="דגם תלת־ממדי של פרק 38 ב&quot;דיונים&quot; של מקיאוולי. מודל שטח אחד וקבוע של אירופה, הים התיכון והמזרח התיכון, ועליו המקרה של רומא בשני צעדים: מי עם רומא, מי נגדה, מה עמד להחלטה ומה קרה. 3D atlas, terrain model, history map.">
+<title>אטלס הדיונים בתלת־ממד</title>
+<meta name="claude:search" content="אטלס תלת־ממדי ל&quot;דיונים&quot; של מקיאוולי, ספר ראשון: פרקים 38 ו־44. מודל שטח אחד וקבוע של אירופה, הים התיכון והמזרח התיכון, ועליו כל מקרה בצעדים: מי עם מי, מה עמד להחלטה ומה קרה. 3D atlas, terrain model, history map.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700;900&display=swap">
 <style>
@@ -42,6 +42,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;displa
 blockquote{margin:0 0 14px;font-size:20px;line-height:1.45;font-weight:500;color:var(--red)}blockquote small{font:600 14px Assistant,sans-serif;color:var(--soft);white-space:nowrap}
 #text p{margin:0 0 14px}#text h3{font-size:17px;margin:22px 0 4px}dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px}dt,dd{margin:0;padding:7px 0;border-top:1px solid var(--line)}dt{font-weight:700}dt::before,#key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-inline-end:7px}
 #idea{margin:0;padding:9px 14px;background:var(--deep);color:#fff;font-size:15.5px;line-height:1.35}#idea b{font-size:16.5px;display:block}#idea small{font-size:13px;opacity:.85}
+#idea select{display:block;margin-top:5px;font:600 14px Assistant,Arial,sans-serif;color:#fff;background:#ffffff1f;border:1px solid #ffffff66;border-radius:6px;padding:0 9px;height:34px;max-width:100%}#idea option{color:#1c2b30}
 #tabs small{display:block;font-size:13px;font-weight:400;color:var(--soft)}
 #labels .say{white-space:normal;width:max-content;max-width:min(152px,40vw);font:600 14.5px/1.25 Assistant,Arial,sans-serif;padding:0;border:2px solid var(--c);border-radius:10px;overflow:hidden;box-shadow:0 3px 10px #0b252c66}#labels .say u{display:block;text-decoration:none;background:var(--c);color:#fff;font-size:13px;font-weight:700;padding:3px 9px 4px}#labels .say span{display:block;padding:5px 9px 7px}
 #labels .land small{display:block;text-align:center;font:700 14px/1.15 Assistant,Arial,sans-serif}
@@ -73,14 +74,16 @@ const SCENE3D = {}, STORY = {}, CH = {}, ATLAS = {add:(n, d) => { CH[n] = d; }};
 <script>
 {
 const $ = s => document.querySelector(s), T = THREE, still = matchMedia('(prefers-reduced-motion:reduce)').matches, wide = matchMedia('(min-width:900px)');
-const N = +(new URLSearchParams(location.search).get('ch') || 38), stageEl = $('#stage'), cv = $('#c'), labels = $('#labels');
+let N = +(new URLSearchParams(location.search).get('ch') || (location.hash.match(/^#ch-(\d+)/) || [])[1] || 0); const stageEl = $('#stage'), cv = $('#c'), labels = $('#labels');
 const js = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
 const el = (t, x, c) => { const e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e; };
 const R = new T.WebGLRenderer({canvas:cv, antialias:true, alpha:true, preserveDrawingBuffer:!!window.__shot}); R.shadowMap.enabled = true; R.shadowMap.type = T.PCFSoftShadowMap;
 const scene = new T.Scene(), cam = new T.PerspectiveCamera(26, 1, 4, 1600), sun = new T.DirectionalLight('#fff0d4', 2.7), sky = new T.HemisphereLight('#dff2ff', '#a68e68', 1.75); sun.position.set(-58, 66, -47); World.U.uSky.value.setRGB(.76, .87, .89); scene.add(sun, sky, World.ground);
 let D, S3, si = 0, pi = 0, cur = null, V = null, fly = null, t0 = 0, chips = [], geo = [], token = 0, eye = 200, away = null;
 const S = {cx:.53, cy:.37, w:.05, ve:20}, HOME = {az:-.04, el:.98}, v = {...HOME}, SHOT = !!window.__shot;
-const size = () => { const w = stageEl.clientWidth, h = stageEl.clientHeight; R.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); R.setSize(w, h, false); cam.aspect = w / h; };
+/* full sharpness when the picture rests, less while it moves, and less again on a phone that cannot keep up */
+const FULL = Math.min(devicePixelRatio || 1, 2); let quick = wide.matches ? FULL : Math.min(FULL, 1.5), ratio = SHOT ? FULL : quick;
+const size = () => { const w = stageEl.clientWidth, h = stageEl.clientHeight; R.setPixelRatio(ratio); R.setSize(w, h, false); cam.aspect = w / h; }, sharp = r => { if (r !== ratio) { ratio = r; size(); } };
 /* the camera hangs over the middle of the view; 100 units fill the width of the screen */
 function look() {
   eye = 50 / Math.tan(13 / 57.2958) / cam.aspect; cam.position.set(Math.sin(v.az) * Math.cos(v.el), Math.sin(v.el), Math.cos(v.az) * Math.cos(v.el)).multiplyScalar(eye); cam.lookAt(0, 0, 0); cam.far = eye * 4; cam.setViewOffset(cam.aspect * 1000, 1000, 0, wide.matches ? -30 : -62, cam.aspect * 1000, 1000); cam.updateMatrixWorld();
@@ -106,25 +109,33 @@ function geoLabels() { geo = GEO.map(([n, la, lo, a, b, sea]) => { const e = el(
 /* the small map: always the same wide picture, with a red mark where the camera is */
 let mini = null, miniK = ''; function minimap() { const k = [S.cx, S.cy, S.w].map(q => q.toFixed(4)).join(); if (k === miniK) return; miniK = k; mini ||= World.mini(); const c = $('#loc canvas'), g = c.getContext('2d'), b = World.BASE(), w = Kit.clamp(S.w * 2.4, 13.5 / 360, .16), h = w * c.height / c.width, cx = Kit.clamp(S.cx, b.x + w / 2, b.x + b.s - w / 2), cy = Kit.clamp(S.cy, b.y + h / 2, b.y + b.s * .74 - h / 2), k5 = 512 / b.s; g.imageSmoothingQuality = 'high'; g.fillStyle = '#3f9fb0'; g.fillRect(0, 0, 999, 999); g.drawImage(mini, (cx - w / 2 - b.x) * k5, (cy - h / 2 - b.y) * k5, w * k5, h * k5, 0, 0, c.width, c.height); const z = c.width / w, a = Math.max(15, S.w * z), d = Math.max(15, S.w / cam.aspect * .85 * z), x = (S.cx - cx) * z + c.width / 2, y = (S.cy - cy) * z + c.height / 2; g.strokeStyle = '#b3261e'; g.fillStyle = '#b3261e4d'; g.lineWidth = 4; g.fillRect(x - a / 2, y - d / 2, a, d); g.strokeRect(x - a / 2, y - d / 2, a, d); }
 const draw = now => { if (cur) cur.tick(now); look(); place(now); minimap(); R.render(scene, cam); };
-let vis = true; new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(stageEl);
+let vis = true; new IntersectionObserver(e => { vis = e[0].isIntersecting; if (vis) wake(); }).observe(stageEl);
 /* flying: the same ground, another place. Straight zoom when it is only closer or wider, over the hill when it is elsewhere */
-const flyTo = (b, sec, wait = 0, done) => { const a = {...S}, d = Math.hypot(b.cx - a.cx, b.cy - a.cy), top = Math.max(a.w, b.w), hump = Math.max(0, Math.log(d * 1.15 / top)); fly = {t:0, sec, wait, step(t) { const e = Kit.sst(0, 1, (t - wait) / sec), lw = Kit.mix(Math.log(a.w), Math.log(b.w), e) + hump * Math.sin(e * Math.PI); S.w = Math.exp(lw); const f = !hump && Math.abs(a.w / b.w - 1) > .02 ? (a.w - S.w) / (a.w - b.w) : e; S.cx = Kit.mix(a.cx, b.cx, f); S.cy = Kit.mix(a.cy, b.cy, f); S.ve = World.veOf(World.kmOf(S.w, S.cy)); World.U.uOa.value = b === V ? Kit.sst(.7, 1, e) : 1 - e; if (e >= 1) { fly = null; t0 = 0; if (done) done(); } }}; };
-let last = 0; const loop = ms => { requestAnimationFrame(loop); if (!cur || !vis || document.hidden || SHOT) return; const dt = Math.min(.1, (ms - last) / 1000); last = ms; if (fly) { fly.t += dt; fly.step(fly.t); } if (!t0) t0 = ms; draw(still ? 99 : (ms - t0) / 1000); };
+const flyTo = (b, sec, wait = 0, done) => { const a = {...S}, d = Math.hypot(b.cx - a.cx, b.cy - a.cy), top = Math.max(a.w, b.w), hump = Math.max(0, Math.log(d * 1.15 / top)); fly = {t:0, sec, wait, step(t) { const e = Kit.sst(0, 1, (t - wait) / sec), lw = Kit.mix(Math.log(a.w), Math.log(b.w), e) + hump * Math.sin(e * Math.PI); S.w = Math.exp(lw); const f = !hump && Math.abs(a.w / b.w - 1) > .02 ? (a.w - S.w) / (a.w - b.w) : e; S.cx = Kit.mix(a.cx, b.cx, f); S.cy = Kit.mix(a.cy, b.cy, f); S.ve = World.veOf(World.kmOf(S.w, S.cy)); World.U.uOa.value = b === V ? Kit.sst(.7, 1, e) : 1 - e; if (e >= 1) { fly = null; t0 = 0; if (done) done(); } }}; wake(); };
+/* pictures are drawn only while something moves. At rest the phone does nothing */
+let last = 0, running = false, until = 0, slow = [];
+const wake = (ms = 300) => { if (SHOT) return; until = Math.max(until, performance.now() + ms); if (!running) { running = true; last = performance.now(); slow = []; requestAnimationFrame(loop); } };
+const loop = ms => { if (!cur || !vis || document.hidden) { running = false; return; } const real = ms - last, dt = Math.min(.1, Math.max(0, real) / 1000); last = ms; if (fly) { fly.t += dt; fly.step(fly.t); } if (!t0) t0 = ms;
+  const busy = fly || ms < until || P.size || (!still && (ms - t0) / 1000 < lasts); if (busy && real > 0 && real < 400) { slow.push(real); if (slow.length === 12) { if (slow.sort((a, b) => a - b)[6] > 25 && quick > .75) quick = Math.max(.75, quick * .8); slow = []; } }
+  sharp(busy ? quick : quick < 1 ? Math.min(FULL, 1.5) : FULL); draw(still ? 99 : (ms - t0) / 1000); if (busy) requestAnimationFrame(loop); else { running = false; ahead(); } };
+document.addEventListener('visibilitychange', () => wake());
 const wideOf = V => { const w = Math.max(V.w * 5, 15.5 / 360); return {cx:V.cx + (w > .035 ? .0015 : 0), cy:V.cy + w * .02, w}; };
+const frame = m => { let b = m.fit || m.bounds; if (!b) { const q = [...(m.cities || []), ...(m.pins || []), ...(m.zones || []), ...(m.lines || []).flatMap(l => l.pts)], la = q.map(a => a[0]), lo = q.map(a => a[1]), A = Math.max(...la) - Math.min(...la), B = Math.max(...lo) - Math.min(...lo); b = [[Math.min(...la) - A * .15, Math.min(...lo) - B * .15], [Math.max(...la) + A * .15, Math.max(...lo) + B * .15]]; } return World.fit(b, cam.aspect * Math.sin(HOME.el), wide.matches ? .86 : .77, m.min); };
+/* while the reader reads, the ground of the next step is made ready */
+let lasts = 0; const ahead = () => { const n = D.STORIES[si].steps[pi + 1] || (D.STORIES[si + 1] || {steps:[]}).steps[0]; if (n) setTimeout(() => { if (!running) World.detail(...frame(n.map), 1); }, 250); };
 async function show(s, p) {
   const first = !cur; si = s; pi = p; const my = ++token, st = D.STORIES[s].steps[p], m = st.map; $('#card').hidden = true; panel(st); size(); Object.assign(v, HOME); away = null;
-  let b = m.fit || m.bounds; if (!b) { const q = [...(m.cities || []), ...(m.pins || []), ...(m.zones || []), ...(m.lines || []).flatMap(l => l.pts)], la = q.map(a => a[0]), lo = q.map(a => a[1]), A = Math.max(...la) - Math.min(...la), B = Math.max(...lo) - Math.min(...lo); b = [[Math.min(...la) - A * .15, Math.min(...lo) - B * .15], [Math.max(...la) + A * .15, Math.max(...lo) + B * .15]]; }
-  const [cx, cy, w] = World.fit(b, cam.aspect * Math.sin(v.el), wide.matches ? .86 : .77), near = await World.detail(cx, cy, w), X = S3[s + '-' + p] || {}; let land = null;
+  const [cx, cy, w] = frame(m), near = await World.detail(cx, cy, w), X = S3[s + '-' + p] || {}; let land = null;
   if (X.land) land = {...X.land, states:X.land.set ? await borders(X.land.set) : D.GEOM}; else if (m.ents && D.GEOM) land = {roles:m.ents, only:1, src:'', states:Object.fromEntries(Object.keys(m.ents).filter(k => D.GEOM[k]).map(k => [k, {p:D.GEOM[k]}]))}; if (my !== token) return;
   if (cur) { scene.remove(cur.G); cur.dispose(); } V = World.view(cx, cy, w, near); cur = Kit.layer(V, st, {era:/לפנה/.test(st.year) ? 'roman' : '1500', extra:X, land}); scene.add(cur.G); World.paintSheet(V, land, cur.shade); World.U.uOa.value = 1;
   labels.replaceChildren(); chips = cur.anchors.sort((a, b) => a.pri - b.pri).map(a => { const e = el('b', a.who ? null : a.text, a.kind + (a.big ? ' big' : '')); if (a.who) e.append(el('u', a.who), el('span', a.text)); if (a.w) e.style.maxWidth = a.w + 'px'; if (a.sub) e.append(el('small', a.sub)); e.style.setProperty('--c', a.col || '#444'); const i = a.kind === 'land' ? null : el('i', null, a.who ? 'tail' : ''); if (i && a.who) i.style.setProperty('--c', a.col); if (i) labels.append(i); labels.append(e); return {a, e, i, w:e.offsetWidth, h:e.offsetHeight}; }); geoLabels();
   const same = Math.abs(S.w / V.w - 1) < .01 && Math.hypot(S.cx - V.cx, S.cy - V.cy) < V.w * .01; fly = null;
   if (SHOT || still || same) Object.assign(S, {cx, cy, w, ve:V.ve}); else if (first) { Object.assign(S, wideOf(V)); flyTo(V, 1.5, .5); fly.step(0); } else flyTo(V, 1.4);   // the wide opening only once; between cases the camera goes straight there
-  t0 = 0; $('#again').hidden = !cur.end; $('#load').hidden = true; window.__ready = s + '-' + p;
+  t0 = 0; lasts = Math.max(cur.end || 0, X.plague || X.smoke ? 8 : 0, ...(X.say || []).map(q => q.t || 0)) + 1.2; wake(); $('#again').hidden = !cur.end; $('#load').hidden = true; window.__ready = s + '-' + p;
 }
 const borders = n => window.BORDERS && BORDERS[n] ? BORDERS[n] : js(`borders/${n}.js`).then(() => BORDERS[n]);
 $('#loc').onclick = () => { if (!V) return; if (away) { away = null; flyTo(V, 1.6); } else { away = 1; flyTo(wideOf(V), 1.4); } };
-let dt0; const closer = () => { clearTimeout(dt0); dt0 = setTimeout(() => World.detail(S.cx, S.cy, S.w), 250); };
+let dt0; const closer = () => { clearTimeout(dt0); dt0 = setTimeout(() => World.detail(S.cx, S.cy, S.w).then(() => wake()), 250); };
 function panel(st) {
   $('#year h2').textContent = D.old ? st.title : st.year; $('#year p').textContent = D.old ? st.year : st.title; choice(st);
   [...$('#tabs').children].forEach((b, i) => b.setAttribute('aria-selected', i === si)); const n = D.STORIES[si].steps.length;
@@ -139,13 +150,13 @@ function panel(st) {
   M.lastChild.id = 'foot'; if (wide.matches) M.scrollTop = 0;
 }
 /* a chapter retold as decisions: what was on the table, which way it went, what came of it */
-function choice(st) { if (D.old) $('#idea').replaceChildren(el('b', (D.STORIES[si].idea || D.idea)[+(pi === D.STORIES[si].steps.length - 1)]), el('small', D.ideaMore)); const c = $('#choice'), o = D.old && (D.STORIES[si].steps.slice(0, pi + 1).findLast(q => q.opts) || {}).opts; c.hidden = !o; if (!o) return; c.replaceChildren(); if (st.ask) c.append(el('h3', st.ask)); if (st.res) { const p = el('p', null, st.good ? 'good' : ''); p.append(el('b', st.resT || 'התוצאה'), st.res); c.append(p); }
+function choice(st) { if (D.old) $('#idea').replaceChildren(el('b', (D.STORIES[si].idea || D.idea)[+(pi === D.STORIES[si].steps.length - 1)]), pick); const c = $('#choice'), o = D.old && (D.STORIES[si].steps.slice(0, pi + 1).findLast(q => q.opts) || {}).opts; c.hidden = !o; if (!o) return; c.replaceChildren(); if (st.ask) c.append(el('h3', st.ask)); if (st.res) { const p = el('p', null, st.good ? 'good' : ''); p.append(el('b', st.resT || 'התוצאה'), st.res); c.append(p); }
   const u = el('ul'); o.forEach((t, i) => { const l = el('li', t, st.pick == null ? '' : st.pick === i ? 'yes' : 'no'); if (st.pick === i) l.append(el('small', st.tag)); else if (st.why) l.append(el('small', st.why)); u.append(l); }); c.append(u); }
 function told(M, sty, st) { M.append(el('p', st.text)); M.append(el('p', st.lead, 'lead')); const q = el('blockquote', `"${st.quote}" `); q.append(el('small', `מקיאוולי, ${st.page}`)); M.append(q);
-  M.append(el('p', `דגם ניסיון. המילים בבועות הן תקציר שלנו, ולא ציטוט. העובדות נבדקו לפרק 38 באטלס. הגבולות משוערים: הם מחושבים לפי מי החזיק בכל עיר ולפי פני השטח. הבתים והחיילים הם המחשה ולא בקנה מידה, והחצים הרחבים מראים כיוון ולא דרך מדויקת, והגובה מוגזם. קו החוף הוא של היום. גובה: Terrain Tiles on AWS (SRTM, GMTED2010, ETOPO1). חוף, אגמים ונהרות: Natural Earth.`)); M.lastChild.id = 'foot'; if (wide.matches) M.scrollTop = 0; }
+  M.append(el('p', `דגם ניסיון. המילים בבועות הן תקציר שלנו, ולא ציטוט. העובדות נבדקו מול המקורות. הגבולות משוערים: הם מחושבים לפי מי החזיק בכל עיר ולפי פני השטח. הבתים והחיילים הם המחשה ולא בקנה מידה, והחצים הרחבים מראים כיוון ולא דרך מדויקת, והגובה מוגזם. קו החוף הוא של היום. גובה: Terrain Tiles on AWS (SRTM, GMTED2010, ETOPO1). חוף, אגמים ונהרות: Natural Earth.`)); M.lastChild.id = 'foot'; if (wide.matches) M.scrollTop = 0; }
 const go = (s, p) => { show(s, p); if (!wide.matches && scrollY > stageEl.offsetHeight * .4) scrollTo({top:0, behavior:still ? 'auto' : 'smooth'}); };
 $('#next').onclick = () => pi < D.STORIES[si].steps.length - 1 ? go(si, pi + 1) : go((si + 1) % D.STORIES.length, 0); $('#prev').onclick = () => pi ? go(si, pi - 1) : si && go(si - 1, D.STORIES[si - 1].steps.length - 1);
-$('#again').onclick = () => { t0 = 0; if (away || Math.abs(S.w / V.w - 1) > .05) { away = null; flyTo(V, 1); } }; $('#north').onclick = () => { Object.assign(v, HOME, {az:0}); away = null; flyTo(V, .8); };
+$('#again').onclick = () => { t0 = 0; wake(); if (away || Math.abs(S.w / V.w - 1) > .05) { away = null; flyTo(V, 1); } }; $('#north').onclick = () => { Object.assign(v, HOME, {az:0}); away = null; flyTo(V, .8); };
 const card = (n, d, s) => { const c = $('#card'); c.children[1].textContent = n; c.children[2].textContent = d; c.children[3].textContent = s || ''; c.hidden = false; }; $('#card button').onclick = () => { $('#card').hidden = true; };
 function tap(x, y) {
   if (!cur.G.visible) return; let best = [30, null]; const near = (d, f) => { if (d < best[0]) best = [d, f]; };
@@ -160,14 +171,18 @@ cv.onpointermove = e => { const o = P.get(e.pointerId); if (!o) return; const dx
   else { const [a, b] = [...P.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) zoom(d / pinch); pinch = d; pan(dx / 2, dy / 2); } };
 const zoom = f => { if (fly) return; S.w = Kit.clamp(S.w / f, 12 / 40075, .17); closer(); }, pan = (dx, dy) => { if (fly) return; const k = S.w / stageEl.clientWidth, s = Math.sin(v.az), c = Math.cos(v.az); S.cx = Kit.clamp(S.cx - (dx * c + dy * 1.1 * s) * k, World.MX(-11), World.MX(61)); S.cy = Kit.clamp(S.cy - (-dx * s + dy * 1.1 * c) * k, World.MY(59), World.MY(23)); closer(); };
 cv.onpointerup = cv.onpointercancel = e => { if (e.type === 'pointerup' && P.size === 1 && moved < 8) tap(e.offsetX, e.offsetY); P.delete(e.pointerId); pinch = 0; };
+for (const n of ['pointerdown', 'pointermove', 'pointerup', 'wheel']) cv.addEventListener(n, e => { if (P.size || n === 'wheel' || n === 'pointerup') wake(500); }, {passive:true});
 cv.addEventListener('wheel', e => { e.preventDefault(); zoom(Math.exp(-e.deltaY * .0012)); }, {passive:false});
 addEventListener('keydown', e => { if (e.target.closest('input')) return; if (e.key === 'ArrowLeft') $('#next').click(); if (e.key === 'ArrowRight') $('#prev').click(); if (e.key === 'Escape') $('#card').hidden = true; });
-let rt, lw = innerWidth; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (!cur) return; if (Math.abs(innerWidth - lw) > 40) { lw = innerWidth; show(si, pi); } else size(); }, 150); });
+let rt, lw = innerWidth; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (!cur) return; if (Math.abs(innerWidth - lw) > 40) { lw = innerWidth; show(si, pi); } else { size(); wake(); } }, 150); });
 if (window.__shot) document.head.append(el('style', '*{transition:none!important}'));
 window.__at = n => { draw(n); return V.ve.toFixed(1); }; window.__show = show; window.__fly = t => { if (t != null && !fly) { Object.assign(S, wideOf(V)); flyTo(V, 2.6, 1.7); } if (fly) fly.step(t); draw(0); };
-(async () => { const local = /\/3d\//.test(location.pathname); await Promise.all([js((local ? '../' : '') + `ch/${String(N).padStart(2, 0)}.js`), js(`story/${N}.js`).catch(() => {})]); D = CH[N]; S3 = SCENE3D[N] || {};
-  if (STORY[N]) { const old = D; D = {...old, ...STORY[N](old), old}; S3 = {}; D.STORIES.forEach((s, i) => s.steps.forEach((t, j) => { S3[i + '-' + j] = t.x || {}; })); $('#idea').hidden = false;  document.body.classList.add('told'); }
-  $('#tabs').style.gridTemplateColumns = `repeat(${D.STORIES.length},minmax(0,1fr))`; $('#tabs').hidden = D.STORIES.length < 2; $('#tabs').append(...D.STORIES.map((s, i) => { const b = el('button', s.title); if (s.yr && D.old) b.append(el('small', s.yr)); b.role = 'tab'; b.onclick = () => go(i, 0); return b; })); window.__data = D.STORIES.map(s => s.steps.length); await World.init(); await show(0, 0); requestAnimationFrame(loop);
+/* the chapters of this atlas. A story that takes an argument also gets the older data file ch/NN.js */
+const TOLD = [[38, 'פרק 38: רפובליקות חלשות'], [44, 'פרק 44: המון בלי מנהיג']], pick = el('select'); pick.ariaLabel = 'בחירת פרק'; pick.append(...TOLD.map(([n, t]) => { const o = el('option', t); o.value = n; return o; })); pick.onchange = () => chapter(+pick.value);
+async function chapter(n) { if (!TOLD.some(t => t[0] === n)) n = TOLD.at(-1)[0]; if (!STORY[n]) await js(`story/${n}.js`); if (!CH[n] && STORY[n].length) await js(`ch/${n}.js`); N = n; D = CH[N] || {}; S3 = SCENE3D[N] || {};
+  if (STORY[N]) { const old = D; D = {...old, ...STORY[N](old), old}; S3 = {}; D.STORIES.forEach((s, i) => s.steps.forEach((t, j) => { S3[i + '-' + j] = t.x || {}; })); pick.value = N; $('#idea').hidden = false; document.body.classList.add('told'); document.title = 'אטלס הדיונים בתלת־ממד: פרק ' + N; }
+  $('#tabs').style.gridTemplateColumns = `repeat(${D.STORIES.length},minmax(0,1fr))`; $('#tabs').hidden = D.STORIES.length < 2; $('#tabs').replaceChildren(...D.STORIES.map((s, i) => { const b = el('button', s.title); if (s.yr && D.old) b.append(el('small', s.yr)); b.role = 'tab'; b.onclick = () => go(i, 0); return b; })); window.__data = D.STORIES.map(s => s.steps.length); await show(0, 0); }
+(async () => { await World.init(); await chapter(N);
 })().catch(e => { console.error(e); $('#load').hidden = false; $('#load').textContent = 'הדגם לא נטען. כדאי לרענן את הדף.'; });
 }
 </script></body></html>
