@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8">
 <title>אטלס הדיונים בתלת־ממד</title>
-<meta name="claude:search" content="אטלס תלת־ממדי ל&quot;דיונים&quot; של מקיאוולי, ספר ראשון: פרקים 38 ו־44. מודל שטח אחד וקבוע של אירופה, הים התיכון והמזרח התיכון, ועליו כל מקרה בצעדים: מי עם מי, מה עמד להחלטה ומה קרה. 3D atlas, terrain model, history map.">
+<meta name="claude:search" content="אטלס תלת־ממדי ל&quot;דיונים&quot; של מקיאוולי, ספר ראשון: פרקים 38, 44 ו־47. מודל שטח אחד וקבוע של אירופה, הים התיכון והמזרח התיכון, ועליו כל מקרה בצעדים: מי עם מי, מה עמד להחלטה ומה קרה. 3D atlas, terrain model, history map.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700;900&display=swap">
 <style>
@@ -178,7 +178,7 @@ let rt, lw = innerWidth; addEventListener('resize', () => { clearTimeout(rt); rt
 if (window.__shot) document.head.append(el('style', '*{transition:none!important}'));
 window.__at = n => { draw(n); return V.ve.toFixed(1); }; window.__show = show; window.__fly = t => { if (t != null && !fly) { Object.assign(S, wideOf(V)); flyTo(V, 2.6, 1.7); } if (fly) fly.step(t); draw(0); };
 /* the chapters of this atlas. A story that takes an argument also gets the older data file ch/NN.js */
-const TOLD = [[38, 'פרק 38: רפובליקות חלשות'], [44, 'פרק 44: המון בלי מנהיג']], pick = el('select'); pick.ariaLabel = 'בחירת פרק'; pick.append(...TOLD.map(([n, t]) => { const o = el('option', t); o.value = n; return o; })); pick.onchange = () => chapter(+pick.value);
+const TOLD = [[38, 'פרק 38: רפובליקות חלשות'], [44, 'פרק 44: המון בלי מנהיג'], [47, 'פרק 47: טועים בכללי, לא בפרטים']], pick = el('select'); pick.ariaLabel = 'בחירת פרק'; pick.append(...TOLD.map(([n, t]) => { const o = el('option', t); o.value = n; return o; })); pick.onchange = () => chapter(+pick.value);
 async function chapter(n) { if (!TOLD.some(t => t[0] === n)) n = TOLD.at(-1)[0]; if (!STORY[n]) await js(`story/${n}.js`); if (!CH[n] && STORY[n].length) await js(`ch/${n}.js`); N = n; D = CH[N] || {}; S3 = SCENE3D[N] || {};
   if (STORY[N]) { const old = D; D = {...old, ...STORY[N](old), old}; S3 = {}; D.STORIES.forEach((s, i) => s.steps.forEach((t, j) => { S3[i + '-' + j] = t.x || {}; })); pick.value = N; $('#idea').hidden = false; document.body.classList.add('told'); document.title = 'אטלס הדיונים בתלת־ממד: פרק ' + N; }
   $('#tabs').style.gridTemplateColumns = `repeat(${D.STORIES.length},minmax(0,1fr))`; $('#tabs').hidden = D.STORIES.length < 2; $('#tabs').replaceChildren(...D.STORIES.map((s, i) => { const b = el('button', s.title); if (s.yr && D.old) b.append(el('small', s.yr)); b.role = 'tab'; b.onclick = () => go(i, 0); return b; })); window.__data = D.STORIES.map(s => s.steps.length); await show(0, 0); }
