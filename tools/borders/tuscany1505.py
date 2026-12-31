@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Borders of Florence in 1505 and 1512, approximate, joined from the checked set tuscany-1502.
 1505: Arezzo is back under Florence, Pisa still in revolt. 1512: Pisa is Florentine too (since 1509). Facts: facts/ch52.md, facts/ch53.md.
-usage: python3 tools/borders/tuscany1505.py   (writes 3d/borders/tuscany-1505.js and tuscany-1512.js)"""
+usage: python3 tools/borders/tuscany1505.py   (writes 3d/borders/tuscany-1505.js, tuscany-1512.js, and tuscany-1512r.js: 1512 with Siena and Lucca, facts/ch55.md)"""
 import json, os, re
 from shapely.geometry import Polygon
 from shapely.ops import unary_union
@@ -14,3 +14,4 @@ def out(tag, d): open(R + tag + '.js', 'w').write('(window.BORDERS=window.BORDER
 fi = 'הרפובליקה של פירנצה'
 out('tuscany-1505', {'fi': {'n': fi, 'p': join(['fi', 'ar'])}, 'pi': S['pi']})
 out('tuscany-1512', {'fi': {'n': fi, 'p': join(['fi', 'ar', 'pi'])}})
+out('tuscany-1512r', {'fi': {'n': fi, 'p': join(['fi', 'ar', 'pi'])}, 'si': S['si'], 'lu': S['lu']})
